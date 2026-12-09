@@ -1,0 +1,4873 @@
+{
+"clips": {
+"ding1-wei1": "丁偎",
+"ding1-wei2": "丁唯",
+"ding1-wei3": "丁伟",
+"ding1-wei4": "丁为",
+"ding1-wei5": "丁煀",
+"ding3-wei1": "顶偎",
+"ding3-wei2": "顶唯",
+"ding3-wei3": "顶伟",
+"ding3-wei4": "顶为",
+"ding3-wei5": "顶煀",
+"ding4-wei1": "啶偎",
+"ding4-wei2": "啶唯",
+"ding4-wei3": "啶伟",
+"ding4-wei4": "啶为",
+"ding4-wei5": "啶煀",
+"shang1-xue1": "伤削",
+"shang1-xue2": "伤学",
+"shang1-xue3": "伤雪",
+"shang1-xue4": "伤血",
+"shang3-xue1": "垧削",
+"shang3-xue2": "垧学",
+"shang3-xue3": "垧雪",
+"shang3-xue4": "垧血",
+"shang4-xue1": "上削",
+"shang4-xue2": "上学",
+"shang4-xue3": "上雪",
+"shang4-xue4": "上血",
+"shang1-ban1": "伤扳",
+"shang1-ban3": "伤坂",
+"shang1-ban4": "伤伴",
+"shang1-ban5": "伤螁",
+"shang3-ban1": "垧扳",
+"shang3-ban3": "垧坂",
+"shang3-ban4": "垧伴",
+"shang3-ban5": "垧螁",
+"shang4-ban1": "上扳",
+"shang4-ban3": "上坂",
+"shang4-ban4": "上伴",
+"shang4-ban5": "上螁",
+"shang1-ke1": "伤嗑",
+"shang1-ke2": "伤咳",
+"shang1-ke3": "伤可",
+"shang1-ke4": "伤克",
+"shang3-ke1": "垧嗑",
+"shang3-ke2": "垧咳",
+"shang3-ke3": "垧可",
+"shang3-ke4": "垧克",
+"shang4-ke1": "上嗑",
+"shang4-ke2": "上咳",
+"shang4-ke3": "上可",
+"shang4-ke4": "上克",
+"qiu1-jun1": "丘军",
+"qiu1-jun3": "丘𢉦",
+"qiu1-jun4": "丘俊",
+"qiu2-jun1": "俅军",
+"qiu2-jun3": "俅𢉦",
+"qiu2-jun4": "俅俊",
+"qiu3-jun1": "糗军",
+"qiu3-jun3": "糗𢉦",
+"qiu3-jun4": "糗俊",
+"qiu4-jun1": "䟬军",
+"qiu4-jun3": "䟬𢉦",
+"qiu4-jun4": "䟬俊",
+"dong1-xi1": "东僖",
+"dong1-xi2": "东习",
+"dong1-xi3": "东喜",
+"dong1-xi4": "东戏",
+"dong3-xi1": "懂僖",
+"dong3-xi2": "懂习",
+"dong3-xi3": "懂喜",
+"dong3-xi4": "懂戏",
+"dong4-xi1": "侗僖",
+"dong4-xi2": "侗习",
+"dong4-xi3": "侗喜",
+"dong4-xi4": "侗戏",
+"zhong1-guo1": "中呙",
+"zhong1-guo2": "中国",
+"zhong1-guo3": "中果",
+"zhong1-guo4": "中过",
+"zhong3-guo1": "冢呙",
+"zhong3-guo2": "冢国",
+"zhong3-guo3": "冢果",
+"zhong3-guo4": "冢过",
+"zhong4-guo1": "仲呙",
+"zhong4-guo2": "仲国",
+"zhong4-guo3": "仲果",
+"zhong4-guo4": "仲过",
+"yu1-qian1": "淤仟",
+"yu1-qian2": "淤乾",
+"yu1-qian3": "淤凵",
+"yu1-qian4": "淤倩",
+"yu1-qian5": "淤籖",
+"yu2-qian1": "于仟",
+"yu2-qian2": "于乾",
+"yu2-qian3": "于凵",
+"yu2-qian4": "于倩",
+"yu2-qian5": "于籖",
+"yu3-qian1": "与仟",
+"yu3-qian2": "与乾",
+"yu3-qian3": "与凵",
+"yu3-qian4": "与倩",
+"yu3-qian5": "与籖",
+"yu4-qian1": "喻仟",
+"yu4-qian2": "喻乾",
+"yu4-qian3": "喻凵",
+"yu4-qian4": "喻倩",
+"yu4-qian5": "喻籖",
+"shen1-me1": "伸嚒",
+"shen1-me5": "伸么",
+"shen2-me1": "什嚒",
+"shen2-me5": "什么",
+"shen3-me1": "哂嚒",
+"shen3-me5": "哂么",
+"shen4-me1": "慎嚒",
+"shen4-me5": "慎么",
+"jin1-tian1": "今天",
+"jin1-tian2": "今填",
+"jin1-tian3": "今忝",
+"jin1-tian4": "今掭",
+"jin3-tian1": "仅天",
+"jin3-tian2": "仅填",
+"jin3-tian3": "仅忝",
+"jin3-tian4": "仅掭",
+"jin4-tian1": "劲天",
+"jin4-tian2": "劲填",
+"jin4-tian3": "劲忝",
+"jin4-tian4": "劲掭",
+"yu1-jie1": "淤喈",
+"yu1-jie2": "淤劫",
+"yu1-jie3": "淤姐",
+"yu1-jie4": "淤介",
+"yu2-jie1": "于喈",
+"yu2-jie2": "于劫",
+"yu2-jie3": "于姐",
+"yu2-jie4": "于介",
+"yu3-jie1": "与喈",
+"yu3-jie2": "与劫",
+"yu3-jie3": "与姐",
+"yu3-jie4": "与介",
+"yu4-jie1": "喻喈",
+"yu4-jie2": "喻劫",
+"yu4-jie3": "喻姐",
+"yu4-jie4": "喻介",
+"ni1-hao1": "妮嚆",
+"ni1-hao2": "妮嗥",
+"ni1-hao3": "妮好",
+"ni1-hao4": "妮号",
+"ni2-hao1": "倪嚆",
+"ni2-hao2": "倪嗥",
+"ni2-hao3": "倪好",
+"ni2-hao4": "倪号",
+"ni3-hao1": "你嚆",
+"ni3-hao2": "你嗥",
+"ni3-hao3": "你好",
+"ni3-hao4": "你号",
+"ni4-hao1": "伲嚆",
+"ni4-hao2": "伲嗥",
+"ni4-hao3": "伲好",
+"ni4-hao4": "伲号",
+"shi1-yong1": "失佣",
+"shi1-yong2": "失喁",
+"shi1-yong3": "失俑",
+"shi1-yong4": "失用",
+"shi2-yong1": "十佣",
+"shi2-yong2": "十喁",
+"shi2-yong3": "十俑",
+"shi2-yong4": "十用",
+"shi3-yong1": "使佣",
+"shi3-yong2": "使喁",
+"shi3-yong3": "使俑",
+"shi3-yong4": "使用",
+"shi4-yong1": "世佣",
+"shi4-yong2": "世喁",
+"shi4-yong3": "世俑",
+"shi4-yong4": "世用",
+"xian1-sheng1": "仙升",
+"xian1-sheng2": "仙绳",
+"xian1-sheng3": "仙省",
+"xian1-sheng4": "仙剩",
+"xian2-sheng1": "咸升",
+"xian2-sheng2": "咸绳",
+"xian2-sheng3": "咸省",
+"xian2-sheng4": "咸剩",
+"xian3-sheng1": "冼升",
+"xian3-sheng2": "冼绳",
+"xian3-sheng3": "冼省",
+"xian3-sheng4": "冼剩",
+"xian4-sheng1": "县升",
+"xian4-sheng2": "县绳",
+"xian4-sheng3": "县省",
+"xian4-sheng4": "县剩",
+"guan1-xi1": "倌僖",
+"guan1-xi2": "倌习",
+"guan1-xi3": "倌喜",
+"guan1-xi4": "倌戏",
+"guan3-xi1": "管僖",
+"guan3-xi2": "管习",
+"guan3-xi3": "管喜",
+"guan3-xi4": "管戏",
+"guan4-xi1": "惯僖",
+"guan4-xi2": "惯习",
+"guan4-xi3": "惯喜",
+"guan4-xi4": "惯戏",
+"zai1-jian1": "哉兼",
+"zai1-jian3": "哉俭",
+"zai1-jian4": "哉件",
+"zai1-jian5": "哉橺",
+"zai3-jian1": "仔兼",
+"zai3-jian3": "仔俭",
+"zai3-jian4": "仔件",
+"zai3-jian5": "仔橺",
+"zai4-jian1": "再兼",
+"zai4-jian3": "再俭",
+"zai4-jian4": "再件",
+"zai4-jian5": "再橺",
+"nong2-cun1": "侬村",
+"nong2-cun2": "侬存",
+"nong2-cun3": "侬忖",
+"nong2-cun4": "侬寸",
+"nong3-cun1": "䵜村",
+"nong3-cun2": "䵜存",
+"nong3-cun3": "䵜忖",
+"nong3-cun4": "䵜寸",
+"nong4-cun1": "弄村",
+"nong4-cun2": "弄存",
+"nong4-cun3": "弄忖",
+"nong4-cun4": "弄寸",
+"feng1-sheng1": "丰升",
+"feng1-sheng2": "丰绳",
+"feng1-sheng3": "丰省",
+"feng1-sheng4": "丰剩",
+"feng2-sheng1": "冯升",
+"feng2-sheng2": "冯绳",
+"feng2-sheng3": "冯省",
+"feng2-sheng4": "冯剩",
+"feng3-sheng1": "唪升",
+"feng3-sheng2": "唪绳",
+"feng3-sheng3": "唪省",
+"feng3-sheng4": "唪剩",
+"feng4-sheng1": "俸升",
+"feng4-sheng2": "俸绳",
+"feng4-sheng3": "俸省",
+"feng4-sheng4": "俸剩",
+"liu1-ji1": "溜丌",
+"liu1-ji2": "溜亟",
+"liu1-ji3": "溜几",
+"liu1-ji4": "溜伎",
+"liu2-ji1": "刘丌",
+"liu2-ji2": "刘亟",
+"liu2-ji3": "刘几",
+"liu2-ji4": "刘伎",
+"liu3-ji1": "柳丌",
+"liu3-ji2": "柳亟",
+"liu3-ji3": "柳几",
+"liu3-ji4": "柳伎",
+"liu4-ji1": "六丌",
+"liu4-ji2": "六亟",
+"liu4-ji3": "六几",
+"liu4-ji4": "六伎",
+"liu1-chang1": "溜伥",
+"liu1-chang2": "溜偿",
+"liu1-chang3": "溜厂",
+"liu1-chang4": "溜倡",
+"liu1-chang5": "溜蟐",
+"liu2-chang1": "刘伥",
+"liu2-chang2": "刘偿",
+"liu2-chang3": "刘厂",
+"liu2-chang4": "刘倡",
+"liu2-chang5": "刘蟐",
+"liu3-chang1": "柳伥",
+"liu3-chang2": "柳偿",
+"liu3-chang3": "柳厂",
+"liu3-chang4": "柳倡",
+"liu3-chang5": "柳蟐",
+"liu4-chang1": "六伥",
+"liu4-chang2": "六偿",
+"liu4-chang3": "六厂",
+"liu4-chang4": "六倡",
+"liu4-chang5": "六蟐",
+"bei1-jing1": "卑京",
+"bei1-jing3": "卑井",
+"bei1-jing4": "卑净",
+"bei1-jing5": "卑燝",
+"bei3-jing1": "北京",
+"bei3-jing3": "北井",
+"bei3-jing4": "北净",
+"bei3-jing5": "北燝",
+"bei4-jing1": "倍京",
+"bei4-jing3": "倍井",
+"bei4-jing4": "倍净",
+"bei4-jing5": "倍燝",
+"yi1-sheng1": "一升",
+"yi1-sheng2": "一绳",
+"yi1-sheng3": "一省",
+"yi1-sheng4": "一剩",
+"yi2-sheng1": "仪升",
+"yi2-sheng2": "仪绳",
+"yi2-sheng3": "仪省",
+"yi2-sheng4": "仪剩",
+"yi3-sheng1": "乙升",
+"yi3-sheng2": "乙绳",
+"yi3-sheng3": "乙省",
+"yi3-sheng4": "乙剩",
+"yi4-sheng1": "义升",
+"yi4-sheng2": "义绳",
+"yi4-sheng3": "义省",
+"yi4-sheng4": "义剩",
+"shi1-hao1": "失嚆",
+"shi1-hao2": "失嗥",
+"shi1-hao3": "失好",
+"shi1-hao4": "失号",
+"shi2-hao1": "十嚆",
+"shi2-hao2": "十嗥",
+"shi2-hao3": "十好",
+"shi2-hao4": "十号",
+"shi3-hao1": "使嚆",
+"shi3-hao2": "使嗥",
+"shi3-hao3": "使好",
+"shi3-hao4": "使号",
+"shi4-hao1": "世嚆",
+"shi4-hao2": "世嗥",
+"shi4-hao3": "世好",
+"shi4-hao4": "世号",
+"ye1-shi1": "噎失",
+"ye1-shi2": "噎十",
+"ye1-shi3": "噎使",
+"ye1-shi4": "噎世",
+"ye1-shi5": "噎匙",
+"ye2-shi1": "揶失",
+"ye2-shi2": "揶十",
+"ye2-shi3": "揶使",
+"ye2-shi4": "揶世",
+"ye2-shi5": "揶匙",
+"ye3-shi1": "也失",
+"ye3-shi2": "也十",
+"ye3-shi3": "也使",
+"ye3-shi4": "也世",
+"ye3-shi5": "也匙",
+"ye4-shi1": "业失",
+"ye4-shi2": "业十",
+"ye4-shi3": "业使",
+"ye4-shi4": "业世",
+"ye4-shi5": "业匙",
+"ming2-zi1": "冥兹",
+"ming2-zi2": "冥蓻",
+"ming2-zi3": "冥姊",
+"ming2-zi4": "冥字",
+"ming2-zi5": "冥子",
+"ming3-zi1": "酩兹",
+"ming3-zi2": "酩蓻",
+"ming3-zi3": "酩姊",
+"ming3-zi4": "酩字",
+"ming3-zi5": "酩子",
+"ming4-zi1": "命兹",
+"ming4-zi2": "命蓻",
+"ming4-zi3": "命姊",
+"ming4-zi4": "命字",
+"ming4-zi5": "命子",
+"hou1-tian1": "齁天",
+"hou1-tian2": "齁填",
+"hou1-tian3": "齁忝",
+"hou1-tian4": "齁掭",
+"hou2-tian1": "侯天",
+"hou2-tian2": "侯填",
+"hou2-tian3": "侯忝",
+"hou2-tian4": "侯掭",
+"hou3-tian1": "吼天",
+"hou3-tian2": "吼填",
+"hou3-tian3": "吼忝",
+"hou3-tian4": "吼掭",
+"hou4-tian1": "候天",
+"hou4-tian2": "候填",
+"hou4-tian3": "候忝",
+"hou4-tian4": "候掭",
+"hou1-lai2": "齁崃",
+"hou1-lai3": "齁㚓",
+"hou1-lai4": "齁濑",
+"hou2-lai2": "侯崃",
+"hou2-lai3": "侯㚓",
+"hou2-lai4": "侯濑",
+"hou3-lai2": "吼崃",
+"hou3-lai3": "吼㚓",
+"hou3-lai4": "吼濑",
+"hou4-lai2": "候崃",
+"hou4-lai3": "候㚓",
+"hou4-lai4": "候濑",
+"gao1-su1": "槔稣",
+"gao1-su2": "槔俗",
+"gao1-su3": "槔𣷶",
+"gao1-su4": "槔僳",
+"gao3-su1": "搞稣",
+"gao3-su2": "搞俗",
+"gao3-su3": "搞𣷶",
+"gao3-su4": "搞僳",
+"gao4-su1": "告稣",
+"gao4-su2": "告俗",
+"gao4-su3": "告𣷶",
+"gao4-su4": "告僳",
+"ka1-fei1": "咔啡",
+"ka1-fei2": "咔淝",
+"ka1-fei3": "咔匪",
+"ka1-fei4": "咔吠",
+"ka3-fei1": "佧啡",
+"ka3-fei2": "佧淝",
+"ka3-fei3": "佧匪",
+"ka3-fei4": "佧吠",
+"shang1-dian1": "伤巅",
+"shang1-dian3": "伤典",
+"shang1-dian4": "伤佃",
+"shang3-dian1": "垧巅",
+"shang3-dian3": "垧典",
+"shang3-dian4": "垧佃",
+"shang4-dian1": "上巅",
+"shang4-dian3": "上典",
+"shang4-dian4": "上佃",
+"shang1-lu1": "伤噜",
+"shang1-lu2": "伤卢",
+"shang1-lu3": "伤卤",
+"shang1-lu4": "伤录",
+"shang1-lu5": "伤氇",
+"shang3-lu1": "垧噜",
+"shang3-lu2": "垧卢",
+"shang3-lu3": "垧卤",
+"shang3-lu4": "垧录",
+"shang3-lu5": "垧氇",
+"shang4-lu1": "上噜",
+"shang4-lu2": "上卢",
+"shang4-lu3": "上卤",
+"shang4-lu4": "上录",
+"shang4-lu5": "上氇",
+"pi1-jiu1": "丕啾",
+"pi1-jiu2": "丕㺵",
+"pi1-jiu3": "丕久",
+"pi1-jiu4": "丕僦",
+"pi1-jiu5": "丕𣐤",
+"pi2-jiu1": "啤啾",
+"pi2-jiu2": "啤㺵",
+"pi2-jiu3": "啤久",
+"pi2-jiu4": "啤僦",
+"pi2-jiu5": "啤𣐤",
+"pi3-jiu1": "仳啾",
+"pi3-jiu2": "仳㺵",
+"pi3-jiu3": "仳久",
+"pi3-jiu4": "仳僦",
+"pi3-jiu5": "仳𣐤",
+"pi4-jiu1": "僻啾",
+"pi4-jiu2": "僻㺵",
+"pi4-jiu3": "僻久",
+"pi4-jiu4": "僻僦",
+"pi4-jiu5": "僻𣐤",
+"xi1-huan1": "僖欢",
+"xi1-huan2": "僖圜",
+"xi1-huan3": "僖缓",
+"xi1-huan4": "僖唤",
+"xi2-huan1": "习欢",
+"xi2-huan2": "习圜",
+"xi2-huan3": "习缓",
+"xi2-huan4": "习唤",
+"xi3-huan1": "喜欢",
+"xi3-huan2": "喜圜",
+"xi3-huan3": "喜缓",
+"xi3-huan4": "喜唤",
+"xi4-huan1": "戏欢",
+"xi4-huan2": "戏圜",
+"xi4-huan3": "戏缓",
+"xi4-huan4": "戏唤",
+"tu1-pian1": "凸偏",
+"tu1-pian2": "凸胼",
+"tu1-pian3": "凸覑",
+"tu1-pian4": "凸片",
+"tu2-pian1": "图偏",
+"tu2-pian2": "图胼",
+"tu2-pian3": "图覑",
+"tu2-pian4": "图片",
+"tu3-pian1": "吐偏",
+"tu3-pian2": "吐胼",
+"tu3-pian3": "吐覑",
+"tu3-pian4": "吐片",
+"tu4-pian1": "兔偏",
+"tu4-pian2": "兔胼",
+"tu4-pian3": "兔覑",
+"tu4-pian4": "兔片",
+"fu1-xi1": "呋僖",
+"fu1-xi2": "呋习",
+"fu1-xi3": "呋喜",
+"fu1-xi4": "呋戏",
+"fu2-xi1": "伏僖",
+"fu2-xi2": "伏习",
+"fu2-xi3": "伏喜",
+"fu2-xi4": "伏戏",
+"fu3-xi1": "俯僖",
+"fu3-xi2": "俯习",
+"fu3-xi3": "俯喜",
+"fu3-xi4": "俯戏",
+"fu4-xi1": "付僖",
+"fu4-xi2": "付习",
+"fu4-xi3": "付喜",
+"fu4-xi4": "付戏",
+"xia1-song1": "瞎凇",
+"xia1-song2": "瞎㞞",
+"xia1-song3": "瞎怂",
+"xia1-song4": "瞎宋",
+"xia2-song1": "侠凇",
+"xia2-song2": "侠㞞",
+"xia2-song3": "侠怂",
+"xia2-song4": "侠宋",
+"xia3-song1": "閜凇",
+"xia3-song2": "閜㞞",
+"xia3-song3": "閜怂",
+"xia3-song4": "閜宋",
+"xia4-song1": "下凇",
+"xia4-song2": "下㞞",
+"xia4-song3": "下怂",
+"xia4-song4": "下宋",
+"xia1-yan1": "瞎嫣",
+"xia1-yan2": "瞎严",
+"xia1-yan3": "瞎俨",
+"xia1-yan4": "瞎厌",
+"xia2-yan1": "侠嫣",
+"xia2-yan2": "侠严",
+"xia2-yan3": "侠俨",
+"xia2-yan4": "侠厌",
+"xia3-yan1": "閜嫣",
+"xia3-yan2": "閜严",
+"xia3-yan3": "閜俨",
+"xia3-yan4": "閜厌",
+"xia4-yan1": "下嫣",
+"xia4-yan2": "下严",
+"xia4-yan3": "下俨",
+"xia4-yan4": "下厌",
+"da1-xue1": "嗒削",
+"da1-xue2": "嗒学",
+"da1-xue3": "嗒雪",
+"da1-xue4": "嗒血",
+"da2-xue1": "哒削",
+"da2-xue2": "哒学",
+"da2-xue3": "哒雪",
+"da2-xue4": "哒血",
+"da3-xue1": "打削",
+"da3-xue2": "打学",
+"da3-xue3": "打雪",
+"da3-xue4": "打血",
+"da4-xue1": "大削",
+"da4-xue2": "大学",
+"da4-xue3": "大雪",
+"da4-xue4": "大血",
+"da1-jia1": "嗒佳",
+"da1-jia2": "嗒恝",
+"da1-jia3": "嗒假",
+"da1-jia4": "嗒价",
+"da2-jia1": "哒佳",
+"da2-jia2": "哒恝",
+"da2-jia3": "哒假",
+"da2-jia4": "哒价",
+"da3-jia1": "打佳",
+"da3-jia2": "打恝",
+"da3-jia3": "打假",
+"da3-jia4": "打价",
+"da4-jia1": "大佳",
+"da4-jia2": "大恝",
+"da4-jia3": "大假",
+"da4-jia4": "大价",
+"tou1-nao1": "偷孬",
+"tou1-nao2": "偷呶",
+"tou1-nao3": "偷垴",
+"tou1-nao4": "偷淖",
+"tou2-nao1": "亠孬",
+"tou2-nao2": "亠呶",
+"tou2-nao3": "亠垴",
+"tou2-nao4": "亠淖",
+"tou3-nao1": "钭孬",
+"tou3-nao2": "钭呶",
+"tou3-nao3": "钭垴",
+"tou3-nao4": "钭淖",
+"tou4-nao1": "透孬",
+"tou4-nao2": "透呶",
+"tou4-nao3": "透垴",
+"tou4-nao4": "透淖",
+"sun1-di1": "孙低",
+"sun1-di2": "孙嘀",
+"sun1-di3": "孙底",
+"sun1-di4": "孙地",
+"sun3-di1": "损低",
+"sun3-di2": "损嘀",
+"sun3-di3": "损底",
+"sun3-di4": "损地",
+"meng1-gong1": "擝供",
+"meng1-gong3": "擝巩",
+"meng1-gong4": "擝共",
+"meng1-gong5": "擝慐",
+"meng2-gong1": "朦供",
+"meng2-gong3": "朦巩",
+"meng2-gong4": "朦共",
+"meng2-gong5": "朦慐",
+"meng3-gong1": "勐供",
+"meng3-gong3": "勐巩",
+"meng3-gong4": "勐共",
+"meng3-gong5": "勐慐",
+"meng4-gong1": "孟供",
+"meng4-gong3": "孟巩",
+"meng4-gong4": "孟共",
+"meng4-gong5": "孟慐",
+"xue1-xi1": "削僖",
+"xue1-xi2": "削习",
+"xue1-xi3": "削喜",
+"xue1-xi4": "削戏",
+"xue2-xi1": "学僖",
+"xue2-xi2": "学习",
+"xue2-xi3": "学喜",
+"xue2-xi4": "学戏",
+"xue3-xi1": "雪僖",
+"xue3-xi2": "雪习",
+"xue3-xi3": "雪喜",
+"xue3-xi4": "雪戏",
+"xue4-xi1": "血僖",
+"xue4-xi2": "血习",
+"xue4-xi3": "血喜",
+"xue4-xi4": "血戏",
+"xue1-xiao1": "削哓",
+"xue1-xiao2": "削崤",
+"xue1-xiao3": "削小",
+"xue1-xiao4": "削啸",
+"xue1-xiao5": "削恷",
+"xue2-xiao1": "学哓",
+"xue2-xiao2": "学崤",
+"xue2-xiao3": "学小",
+"xue2-xiao4": "学啸",
+"xue2-xiao5": "学恷",
+"xue3-xiao1": "雪哓",
+"xue3-xiao2": "雪崤",
+"xue3-xiao3": "雪小",
+"xue3-xiao4": "雪啸",
+"xue3-xiao5": "雪恷",
+"xue4-xiao1": "血哓",
+"xue4-xiao2": "血崤",
+"xue4-xiao3": "血小",
+"xue4-xiao4": "血啸",
+"xue4-xiao5": "血恷",
+"song1-lian2": "凇奁",
+"song1-lian3": "凇敛",
+"song1-lian4": "凇恋",
+"song2-lian2": "㞞奁",
+"song2-lian3": "㞞敛",
+"song2-lian4": "㞞恋",
+"song3-lian2": "怂奁",
+"song3-lian3": "怂敛",
+"song3-lian4": "怂恋",
+"song4-lian2": "宋奁",
+"song4-lian3": "宋敛",
+"song4-lian4": "宋恋",
+"wan1-cheng1": "剜撑",
+"wan1-cheng2": "剜丞",
+"wan1-cheng3": "剜逞",
+"wan1-cheng4": "剜秤",
+"wan2-cheng1": "丸撑",
+"wan2-cheng2": "丸丞",
+"wan2-cheng3": "丸逞",
+"wan2-cheng4": "丸秤",
+"wan3-cheng1": "婉撑",
+"wan3-cheng2": "婉丞",
+"wan3-cheng3": "婉逞",
+"wan3-cheng4": "婉秤",
+"wan4-cheng1": "万撑",
+"wan4-cheng2": "万丞",
+"wan4-cheng3": "万逞",
+"wan4-cheng4": "万秤",
+"zong1-ze2": "宗则",
+"zong1-ze4": "宗仄",
+"zong1-ze5": "宗伬",
+"zong3-ze2": "偬则",
+"zong3-ze4": "偬仄",
+"zong3-ze5": "偬伬",
+"zong4-ze2": "粽则",
+"zong4-ze4": "粽仄",
+"zong4-ze5": "粽伬",
+"ke1-qi1": "嗑七",
+"ke1-qi2": "嗑亓",
+"ke1-qi3": "嗑乞",
+"ke1-qi4": "嗑器",
+"ke1-qi5": "嗑簯",
+"ke2-qi1": "咳七",
+"ke2-qi2": "咳亓",
+"ke2-qi3": "咳乞",
+"ke2-qi4": "咳器",
+"ke2-qi5": "咳簯",
+"ke3-qi1": "可七",
+"ke3-qi2": "可亓",
+"ke3-qi3": "可乞",
+"ke3-qi4": "可器",
+"ke3-qi5": "可簯",
+"ke4-qi1": "克七",
+"ke4-qi2": "克亓",
+"ke4-qi3": "克乞",
+"ke4-qi4": "克器",
+"ke4-qi5": "克簯",
+"jia1-ting1": "佳厅",
+"jia1-ting2": "佳亭",
+"jia1-ting3": "佳挺",
+"jia1-ting4": "佳𢬫",
+"jia2-ting1": "恝厅",
+"jia2-ting2": "恝亭",
+"jia2-ting3": "恝挺",
+"jia2-ting4": "恝𢬫",
+"jia3-ting1": "假厅",
+"jia3-ting2": "假亭",
+"jia3-ting3": "假挺",
+"jia3-ting4": "假𢬫",
+"jia4-ting1": "价厅",
+"jia4-ting2": "价亭",
+"jia4-ting3": "价挺",
+"jia4-ting4": "价𢬫",
+"kou1-zhun1": "抠窀",
+"kou1-zhun3": "抠准",
+"kou1-zhun4": "抠稕",
+"kou3-zhun1": "口窀",
+"kou3-zhun3": "口准",
+"kou3-zhun4": "口稕",
+"kou4-zhun1": "叩窀",
+"kou4-zhun3": "叩准",
+"kou4-zhun4": "叩稕",
+"fu1-bi1": "呋逼",
+"fu1-bi2": "呋荸",
+"fu1-bi3": "呋俾",
+"fu1-bi4": "呋哔",
+"fu2-bi1": "伏逼",
+"fu2-bi2": "伏荸",
+"fu2-bi3": "伏俾",
+"fu2-bi4": "伏哔",
+"fu3-bi1": "俯逼",
+"fu3-bi2": "俯荸",
+"fu3-bi3": "俯俾",
+"fu3-bi4": "俯哔",
+"fu4-bi1": "付逼",
+"fu4-bi2": "付荸",
+"fu4-bi3": "付俾",
+"fu4-bi4": "付哔",
+"you1-mao1": "优猫",
+"you1-mao2": "优旄",
+"you1-mao3": "优卯",
+"you1-mao4": "优冒",
+"you2-mao1": "尢猫",
+"you2-mao2": "尢旄",
+"you2-mao3": "尢卯",
+"you2-mao4": "尢冒",
+"you3-mao1": "卣猫",
+"you3-mao2": "卣旄",
+"you3-mao3": "卣卯",
+"you3-mao4": "卣冒",
+"you4-mao1": "佑猫",
+"you4-mao2": "佑旄",
+"you4-mao3": "佑卯",
+"you4-mao4": "佑冒",
+"gong1-zuo1": "供㵶",
+"gong1-zuo2": "供昨",
+"gong1-zuo3": "供佐",
+"gong1-zuo4": "供作",
+"gong1-zuo5": "供咗",
+"gong3-zuo1": "巩㵶",
+"gong3-zuo2": "巩昨",
+"gong3-zuo3": "巩佐",
+"gong3-zuo4": "巩作",
+"gong3-zuo5": "巩咗",
+"gong4-zuo1": "共㵶",
+"gong4-zuo2": "共昨",
+"gong4-zuo3": "共佐",
+"gong4-zuo4": "共作",
+"gong4-zuo5": "共咗",
+"gong1-chang1": "供伥",
+"gong1-chang2": "供偿",
+"gong1-chang3": "供厂",
+"gong1-chang4": "供倡",
+"gong1-chang5": "供蟐",
+"gong3-chang1": "巩伥",
+"gong3-chang2": "巩偿",
+"gong3-chang3": "巩厂",
+"gong3-chang4": "巩倡",
+"gong3-chang5": "巩蟐",
+"gong4-chang1": "共伥",
+"gong4-chang2": "共偿",
+"gong4-chang3": "共厂",
+"gong4-chang4": "共倡",
+"gong4-chang5": "共蟐",
+"guang1-chang1": "光伥",
+"guang1-chang2": "光偿",
+"guang1-chang3": "光厂",
+"guang1-chang4": "光倡",
+"guang1-chang5": "光蟐",
+"guang3-chang1": "广伥",
+"guang3-chang2": "广偿",
+"guang3-chang3": "广厂",
+"guang3-chang4": "广倡",
+"guang3-chang5": "广蟐",
+"guang4-chang1": "逛伥",
+"guang4-chang2": "逛偿",
+"guang4-chang3": "逛厂",
+"guang4-chang4": "逛倡",
+"guang4-chang5": "逛蟐",
+"kai1-shi1": "开失",
+"kai1-shi2": "开十",
+"kai1-shi3": "开使",
+"kai1-shi4": "开世",
+"kai1-shi5": "开匙",
+"kai3-shi1": "凯失",
+"kai3-shi2": "凯十",
+"kai3-shi3": "凯使",
+"kai3-shi4": "凯世",
+"kai3-shi5": "凯匙",
+"kai4-shi1": "忾失",
+"kai4-shi2": "忾十",
+"kai4-shi3": "忾使",
+"kai4-shi4": "忾世",
+"kai4-shi5": "忾匙",
+"zhang1-shi1": "嫜失",
+"zhang1-shi2": "嫜十",
+"zhang1-shi3": "嫜使",
+"zhang1-shi4": "嫜世",
+"zhang1-shi5": "嫜匙",
+"zhang3-shi1": "仉失",
+"zhang3-shi2": "仉十",
+"zhang3-shi3": "仉使",
+"zhang3-shi4": "仉世",
+"zhang3-shi5": "仉匙",
+"zhang4-shi1": "丈失",
+"zhang4-shi2": "丈十",
+"zhang4-shi3": "丈使",
+"zhang4-shi4": "丈世",
+"zhang4-shi5": "丈匙",
+"zhang1-jun1": "嫜军",
+"zhang1-jun3": "嫜𢉦",
+"zhang1-jun4": "嫜俊",
+"zhang3-jun1": "仉军",
+"zhang3-jun3": "仉𢉦",
+"zhang3-jun4": "仉俊",
+"zhang4-jun1": "丈军",
+"zhang4-jun3": "丈𢉦",
+"zhang4-jun4": "丈俊",
+"zhang1-lei1": "嫜勒",
+"zhang1-lei2": "嫜嫘",
+"zhang1-lei3": "嫜儡",
+"zhang1-lei4": "嫜泪",
+"zhang1-lei5": "嫜嘞",
+"zhang3-lei1": "仉勒",
+"zhang3-lei2": "仉嫘",
+"zhang3-lei3": "仉儡",
+"zhang3-lei4": "仉泪",
+"zhang3-lei5": "仉嘞",
+"zhang4-lei1": "丈勒",
+"zhang4-lei2": "丈嫘",
+"zhang4-lei3": "丈儡",
+"zhang4-lei4": "丈泪",
+"zhang4-lei5": "丈嘞",
+"peng1-shi1": "嘭失",
+"peng1-shi2": "嘭十",
+"peng1-shi3": "嘭使",
+"peng1-shi4": "嘭世",
+"peng1-shi5": "嘭匙",
+"peng2-shi1": "堋失",
+"peng2-shi2": "堋十",
+"peng2-shi3": "堋使",
+"peng2-shi4": "堋世",
+"peng2-shi5": "堋匙",
+"peng3-shi1": "捧失",
+"peng3-shi2": "捧十",
+"peng3-shi3": "捧使",
+"peng3-shi4": "捧世",
+"peng3-shi5": "捧匙",
+"peng4-shi1": "碰失",
+"peng4-shi2": "碰十",
+"peng4-shi3": "碰使",
+"peng4-shi4": "碰世",
+"peng4-shi5": "碰匙",
+"xu1-wei1": "吁偎",
+"xu1-wei2": "吁唯",
+"xu1-wei3": "吁伟",
+"xu1-wei4": "吁为",
+"xu1-wei5": "吁煀",
+"xu2-wei1": "徐偎",
+"xu2-wei2": "徐唯",
+"xu2-wei3": "徐伟",
+"xu2-wei4": "徐为",
+"xu2-wei5": "徐煀",
+"xu3-wei1": "栩偎",
+"xu3-wei2": "栩唯",
+"xu3-wei3": "栩伟",
+"xu3-wei4": "栩为",
+"xu3-wei5": "栩煀",
+"xu4-wei1": "勖偎",
+"xu4-wei2": "勖唯",
+"xu4-wei3": "勖伟",
+"xu4-wei4": "勖为",
+"xu4-wei5": "勖煀",
+"xu1-jie1": "吁喈",
+"xu1-jie2": "吁劫",
+"xu1-jie3": "吁姐",
+"xu1-jie4": "吁介",
+"xu2-jie1": "徐喈",
+"xu2-jie2": "徐劫",
+"xu2-jie3": "徐姐",
+"xu2-jie4": "徐介",
+"xu3-jie1": "栩喈",
+"xu3-jie2": "栩劫",
+"xu3-jie3": "栩姐",
+"xu3-jie4": "栩介",
+"xu4-jie1": "勖喈",
+"xu4-jie2": "勖劫",
+"xu4-jie3": "勖姐",
+"xu4-jie4": "勖介",
+"kuai3-le1": "蒯肋",
+"kuai3-le4": "蒯乐",
+"kuai3-le5": "蒯了",
+"kuai4-le1": "侩肋",
+"kuai4-le4": "侩乐",
+"kuai4-le5": "侩了",
+"yi1-si1": "一丝",
+"yi1-si3": "一死",
+"yi1-si4": "一兕",
+"yi2-si1": "仪丝",
+"yi2-si3": "仪死",
+"yi2-si4": "仪兕",
+"yi3-si1": "乙丝",
+"yi3-si3": "乙死",
+"yi3-si4": "乙兕",
+"yi4-si1": "义丝",
+"yi4-si3": "义死",
+"yi4-si4": "义兕",
+"wo1-men1": "倭椚",
+"wo1-men2": "倭扪",
+"wo1-men4": "倭懑",
+"wo1-men5": "倭们",
+"wo3-men1": "我椚",
+"wo3-men2": "我扪",
+"wo3-men4": "我懑",
+"wo3-men5": "我们",
+"wo4-men1": "卧椚",
+"wo4-men2": "卧扪",
+"wo4-men4": "卧懑",
+"wo4-men5": "卧们",
+"fang1-jian1": "匚兼",
+"fang1-jian3": "匚俭",
+"fang1-jian4": "匚件",
+"fang1-jian5": "匚橺",
+"fang2-jian1": "妨兼",
+"fang2-jian3": "妨俭",
+"fang2-jian4": "妨件",
+"fang2-jian5": "妨橺",
+"fang3-jian1": "仿兼",
+"fang3-jian3": "仿俭",
+"fang3-jian4": "仿件",
+"fang3-jian5": "仿橺",
+"fang4-jian1": "放兼",
+"fang4-jian3": "放俭",
+"fang4-jian4": "放件",
+"fang4-jian5": "放橺",
+"shou1-ji1": "收丌",
+"shou1-ji2": "收亟",
+"shou1-ji3": "收几",
+"shou1-ji4": "收伎",
+"shou3-ji1": "守丌",
+"shou3-ji2": "守亟",
+"shou3-ji3": "守几",
+"shou3-ji4": "守伎",
+"shou4-ji1": "兽丌",
+"shou4-ji2": "兽亟",
+"shou4-ji3": "兽几",
+"shou4-ji4": "兽伎",
+"shou1-biao1": "收彪",
+"shou1-biao3": "收婊",
+"shou1-biao4": "收鳔",
+"shou3-biao1": "守彪",
+"shou3-biao3": "守婊",
+"shou3-biao4": "守鳔",
+"shou4-biao1": "兽彪",
+"shou4-biao3": "兽婊",
+"shou4-biao4": "兽鳔",
+"bao1-zhi1": "勹之",
+"bao1-zhi2": "勹侄",
+"bao1-zhi3": "勹只",
+"bao1-zhi4": "勹制",
+"bao1-zhi5": "勹徔",
+"bao2-zhi1": "薄之",
+"bao2-zhi2": "薄侄",
+"bao2-zhi3": "薄只",
+"bao2-zhi4": "薄制",
+"bao2-zhi5": "薄徔",
+"bao3-zhi1": "保之",
+"bao3-zhi2": "保侄",
+"bao3-zhi3": "保只",
+"bao3-zhi4": "保制",
+"bao3-zhi5": "保徔",
+"bao4-zhi1": "报之",
+"bao4-zhi2": "报侄",
+"bao4-zhi3": "报只",
+"bao4-zhi4": "报制",
+"bao4-zhi5": "报徔",
+"jiao1-shi1": "交失",
+"jiao1-shi2": "交十",
+"jiao1-shi3": "交使",
+"jiao1-shi4": "交世",
+"jiao1-shi5": "交匙",
+"jiao3-shi1": "佼失",
+"jiao3-shi2": "佼十",
+"jiao3-shi3": "佼使",
+"jiao3-shi4": "佼世",
+"jiao3-shi5": "佼匙",
+"jiao4-shi1": "叫失",
+"jiao4-shi2": "叫十",
+"jiao4-shi3": "叫使",
+"jiao4-shi4": "叫世",
+"jiao4-shi5": "叫匙",
+"fang1-fa1": "匚发",
+"fang1-fa2": "匚乏",
+"fang1-fa3": "匚法",
+"fang1-fa4": "匚珐",
+"fang1-fa5": "匚𠲎",
+"fang2-fa1": "妨发",
+"fang2-fa2": "妨乏",
+"fang2-fa3": "妨法",
+"fang2-fa4": "妨珐",
+"fang2-fa5": "妨𠲎",
+"fang3-fa1": "仿发",
+"fang3-fa2": "仿乏",
+"fang3-fa3": "仿法",
+"fang3-fa4": "仿珐",
+"fang3-fa5": "仿𠲎",
+"fang4-fa1": "放发",
+"fang4-fa2": "放乏",
+"fang4-fa3": "放法",
+"fang4-fa4": "放珐",
+"fang4-fa5": "放𠲎",
+"lv2-xing1": "榈兴",
+"lv2-xing2": "榈刑",
+"lv2-xing3": "榈擤",
+"lv2-xing4": "榈姓",
+"lv2-xing5": "榈哘",
+"lv3-xing1": "侣兴",
+"lv3-xing2": "侣刑",
+"lv3-xing3": "侣擤",
+"lv3-xing4": "侣姓",
+"lv3-xing5": "侣哘",
+"lv4-xing1": "律兴",
+"lv4-xing2": "律刑",
+"lv4-xing3": "律擤",
+"lv4-xing4": "律姓",
+"lv4-xing5": "律哘",
+"shi1-hou1": "失齁",
+"shi1-hou2": "失侯",
+"shi1-hou3": "失吼",
+"shi1-hou4": "失候",
+"shi2-hou1": "十齁",
+"shi2-hou2": "十侯",
+"shi2-hou3": "十吼",
+"shi2-hou4": "十候",
+"shi3-hou1": "使齁",
+"shi3-hou2": "使侯",
+"shi3-hou3": "使吼",
+"shi3-hou4": "使候",
+"shi4-hou1": "世齁",
+"shi4-hou2": "世侯",
+"shi4-hou3": "世吼",
+"shi4-hou4": "世候",
+"shi1-jian1": "失兼",
+"shi1-jian3": "失俭",
+"shi1-jian4": "失件",
+"shi1-jian5": "失橺",
+"shi2-jian1": "十兼",
+"shi2-jian3": "十俭",
+"shi2-jian4": "十件",
+"shi2-jian5": "十橺",
+"shi3-jian1": "使兼",
+"shi3-jian3": "使俭",
+"shi3-jian4": "使件",
+"shi3-jian5": "使橺",
+"shi4-jian1": "世兼",
+"shi4-jian3": "世俭",
+"shi4-jian4": "世件",
+"shi4-jian5": "世橺",
+"ming2-tian1": "冥天",
+"ming2-tian2": "冥填",
+"ming2-tian3": "冥忝",
+"ming2-tian4": "冥掭",
+"ming3-tian1": "酩天",
+"ming3-tian2": "酩填",
+"ming3-tian3": "酩忝",
+"ming3-tian4": "酩掭",
+"ming4-tian1": "命天",
+"ming4-tian2": "命填",
+"ming4-tian3": "命忝",
+"ming4-tian4": "命掭",
+"xing1-qi1": "兴七",
+"xing1-qi2": "兴亓",
+"xing1-qi3": "兴乞",
+"xing1-qi4": "兴器",
+"xing1-qi5": "兴簯",
+"xing2-qi1": "刑七",
+"xing2-qi2": "刑亓",
+"xing2-qi3": "刑乞",
+"xing2-qi4": "刑器",
+"xing2-qi5": "刑簯",
+"xing3-qi1": "擤七",
+"xing3-qi2": "擤亓",
+"xing3-qi3": "擤乞",
+"xing3-qi4": "擤器",
+"xing3-qi5": "擤簯",
+"xing4-qi1": "姓七",
+"xing4-qi2": "姓亓",
+"xing4-qi3": "姓乞",
+"xing4-qi4": "姓器",
+"xing4-qi5": "姓簯",
+"yan1-shu1": "嫣书",
+"yan1-shu2": "嫣塾",
+"yan1-shu3": "嫣属",
+"yan1-shu4": "嫣墅",
+"yan2-shu1": "严书",
+"yan2-shu2": "严塾",
+"yan2-shu3": "严属",
+"yan2-shu4": "严墅",
+"yan3-shu1": "俨书",
+"yan3-shu2": "俨塾",
+"yan3-shu3": "俨属",
+"yan3-shu4": "俨墅",
+"yan4-shu1": "厌书",
+"yan4-shu2": "厌塾",
+"yan4-shu3": "厌属",
+"yan4-shu4": "厌墅",
+"ceng1-gong1": "噌供",
+"ceng1-gong3": "噌巩",
+"ceng1-gong4": "噌共",
+"ceng1-gong5": "噌慐",
+"ceng2-gong1": "层供",
+"ceng2-gong3": "层巩",
+"ceng2-gong4": "层共",
+"ceng2-gong5": "层慐",
+"ceng4-gong1": "蹭供",
+"ceng4-gong3": "蹭巩",
+"ceng4-gong4": "蹭共",
+"ceng4-gong5": "蹭慐",
+"ceng1-bu1": "噌晡",
+"ceng1-bu2": "噌醭",
+"ceng1-bu3": "噌卟",
+"ceng1-bu4": "噌不",
+"ceng2-bu1": "层晡",
+"ceng2-bu2": "层醭",
+"ceng2-bu3": "层卟",
+"ceng2-bu4": "层不",
+"ceng4-bu1": "蹭晡",
+"ceng4-bu2": "蹭醭",
+"ceng4-bu3": "蹭卟",
+"ceng4-bu4": "蹭不",
+"peng1-you1": "嘭优",
+"peng1-you2": "嘭尢",
+"peng1-you3": "嘭卣",
+"peng1-you4": "嘭佑",
+"peng1-you5": "嘭蒏",
+"peng2-you1": "堋优",
+"peng2-you2": "堋尢",
+"peng2-you3": "堋卣",
+"peng2-you4": "堋佑",
+"peng2-you5": "堋蒏",
+"peng3-you1": "捧优",
+"peng3-you2": "捧尢",
+"peng3-you3": "捧卣",
+"peng3-you4": "捧佑",
+"peng3-you5": "捧蒏",
+"peng4-you1": "碰优",
+"peng4-you2": "碰尢",
+"peng4-you3": "碰卣",
+"peng4-you4": "碰佑",
+"peng4-you5": "碰蒏",
+"zhu1-bian1": "侏煸",
+"zhu1-bian3": "侏匾",
+"zhu1-bian4": "侏便",
+"zhu1-bian5": "侏炞",
+"zhu2-bian1": "烛煸",
+"zhu2-bian3": "烛匾",
+"zhu2-bian4": "烛便",
+"zhu2-bian5": "烛炞",
+"zhu3-bian1": "丶煸",
+"zhu3-bian3": "丶匾",
+"zhu3-bian4": "丶便",
+"zhu3-bian5": "丶炞",
+"zhu4-bian1": "伫煸",
+"zhu4-bian3": "伫匾",
+"zhu4-bian4": "伫便",
+"zhu4-bian5": "伫炞",
+"zhu1-xi1": "侏僖",
+"zhu1-xi2": "侏习",
+"zhu1-xi3": "侏喜",
+"zhu1-xi4": "侏戏",
+"zhu2-xi1": "烛僖",
+"zhu2-xi2": "烛习",
+"zhu2-xi3": "烛喜",
+"zhu2-xi4": "烛戏",
+"zhu3-xi1": "丶僖",
+"zhu3-xi2": "丶习",
+"zhu3-xi3": "丶喜",
+"zhu3-xi4": "丶戏",
+"zhu4-xi1": "伫僖",
+"zhu4-xi2": "伫习",
+"zhu4-xi3": "伫喜",
+"zhu4-xi4": "伫戏",
+"li1-guang1": "哩光",
+"li1-guang3": "哩广",
+"li1-guang4": "哩逛",
+"li1-guang5": "哩欟",
+"li2-guang1": "厘光",
+"li2-guang3": "厘广",
+"li2-guang4": "厘逛",
+"li2-guang5": "厘欟",
+"li3-guang1": "俚光",
+"li3-guang3": "俚广",
+"li3-guang4": "俚逛",
+"li3-guang5": "俚欟",
+"li4-guang1": "丽光",
+"li4-guang3": "丽广",
+"li4-guang4": "丽逛",
+"li4-guang5": "丽欟",
+"li1-hang1": "哩夯",
+"li1-hang2": "哩杭",
+"li1-hang4": "哩沆",
+"li2-hang1": "厘夯",
+"li2-hang2": "厘杭",
+"li2-hang4": "厘沆",
+"li3-hang1": "俚夯",
+"li3-hang2": "俚杭",
+"li3-hang4": "俚沆",
+"li4-hang1": "丽夯",
+"li4-hang2": "丽杭",
+"li4-hang4": "丽沆",
+"li1-dao1": "哩刀",
+"li1-dao2": "哩捯",
+"li1-dao3": "哩导",
+"li1-dao4": "哩倒",
+"li2-dao1": "厘刀",
+"li2-dao2": "厘捯",
+"li2-dao3": "厘导",
+"li2-dao4": "厘倒",
+"li3-dao1": "俚刀",
+"li3-dao2": "俚捯",
+"li3-dao3": "俚导",
+"li3-dao4": "俚倒",
+"li4-dao1": "丽刀",
+"li4-dao2": "丽捯",
+"li4-dao3": "丽导",
+"li4-dao4": "丽倒",
+"li1-gang1": "哩冈",
+"li1-gang3": "哩岗",
+"li1-gang4": "哩戆",
+"li2-gang1": "厘冈",
+"li2-gang3": "厘岗",
+"li2-gang4": "厘戆",
+"li3-gang1": "俚冈",
+"li3-gang3": "俚岗",
+"li3-gang4": "俚戆",
+"li4-gang1": "丽冈",
+"li4-gang3": "丽岗",
+"li4-gang4": "丽戆",
+"li1-xian1": "哩仙",
+"li1-xian2": "哩咸",
+"li1-xian3": "哩冼",
+"li1-xian4": "哩县",
+"li1-xian5": "哩鑦",
+"li2-xian1": "厘仙",
+"li2-xian2": "厘咸",
+"li2-xian3": "厘冼",
+"li2-xian4": "厘县",
+"li2-xian5": "厘鑦",
+"li3-xian1": "俚仙",
+"li3-xian2": "俚咸",
+"li3-xian3": "俚冼",
+"li3-xian4": "俚县",
+"li3-xian5": "俚鑦",
+"li4-xian1": "丽仙",
+"li4-xian2": "丽咸",
+"li4-xian3": "丽冼",
+"li4-xian4": "丽县",
+"li4-xian5": "丽鑦",
+"li1-di1": "哩低",
+"li1-di2": "哩嘀",
+"li1-di3": "哩底",
+"li1-di4": "哩地",
+"li2-di1": "厘低",
+"li2-di2": "厘嘀",
+"li2-di3": "厘底",
+"li2-di4": "厘地",
+"li3-di1": "俚低",
+"li3-di2": "俚嘀",
+"li3-di3": "俚底",
+"li3-di4": "俚地",
+"li4-di1": "丽低",
+"li4-di2": "丽嘀",
+"li4-di3": "丽底",
+"li4-di4": "丽地",
+"du1-gao1": "嘟槔",
+"du1-gao3": "嘟搞",
+"du1-gao4": "嘟告",
+"du2-gao1": "椟槔",
+"du2-gao3": "椟搞",
+"du2-gao4": "椟告",
+"du3-gao1": "堵槔",
+"du3-gao3": "堵搞",
+"du3-gao4": "堵告",
+"du4-gao1": "妒槔",
+"du4-gao3": "妒搞",
+"du4-gao4": "妒告",
+"yang1-lian2": "央奁",
+"yang1-lian3": "央敛",
+"yang1-lian4": "央恋",
+"yang2-lian2": "佯奁",
+"yang2-lian3": "佯敛",
+"yang2-lian4": "佯恋",
+"yang3-lian2": "仰奁",
+"yang3-lian3": "仰敛",
+"yang3-lian4": "仰恋",
+"yang4-lian2": "怏奁",
+"yang4-lian3": "怏敛",
+"yang4-lian4": "怏恋",
+"yang1-pu1": "央仆",
+"yang1-pu2": "央匍",
+"yang1-pu3": "央圃",
+"yang1-pu4": "央曝",
+"yang1-pu5": "央巬",
+"yang2-pu1": "佯仆",
+"yang2-pu2": "佯匍",
+"yang2-pu3": "佯圃",
+"yang2-pu4": "佯曝",
+"yang2-pu5": "佯巬",
+"yang3-pu1": "仰仆",
+"yang3-pu2": "仰匍",
+"yang3-pu3": "仰圃",
+"yang3-pu4": "仰曝",
+"yang3-pu5": "仰巬",
+"yang4-pu1": "怏仆",
+"yang4-pu2": "怏匍",
+"yang4-pu3": "怏圃",
+"yang4-pu4": "怏曝",
+"yang4-pu5": "怏巬",
+"yang1-rong1": "央茸",
+"yang1-rong2": "央容",
+"yang1-rong3": "央冗",
+"yang1-rong5": "央穃",
+"yang2-rong1": "佯茸",
+"yang2-rong2": "佯容",
+"yang2-rong3": "佯冗",
+"yang2-rong5": "佯穃",
+"yang3-rong1": "仰茸",
+"yang3-rong2": "仰容",
+"yang3-rong3": "仰冗",
+"yang3-rong5": "仰穃",
+"yang4-rong1": "怏茸",
+"yang4-rong2": "怏容",
+"yang4-rong3": "怏冗",
+"yang4-rong5": "怏穃",
+"zhuo1-zi1": "倬兹",
+"zhuo1-zi2": "倬蓻",
+"zhuo1-zi3": "倬姊",
+"zhuo1-zi4": "倬字",
+"zhuo1-zi5": "倬子",
+"zhuo2-zi1": "卓兹",
+"zhuo2-zi2": "卓蓻",
+"zhuo2-zi3": "卓姊",
+"zhuo2-zi4": "卓字",
+"zhuo2-zi5": "卓子",
+"zhuo4-zi1": "㧳兹",
+"zhuo4-zi2": "㧳蓻",
+"zhuo4-zi3": "㧳姊",
+"zhuo4-zi4": "㧳字",
+"zhuo4-zi5": "㧳子",
+"yi1-zi1": "一兹",
+"yi1-zi2": "一蓻",
+"yi1-zi3": "一姊",
+"yi1-zi4": "一字",
+"yi1-zi5": "一子",
+"yi2-zi1": "仪兹",
+"yi2-zi2": "仪蓻",
+"yi2-zi3": "仪姊",
+"yi2-zi4": "仪字",
+"yi2-zi5": "仪子",
+"yi3-zi1": "乙兹",
+"yi3-zi2": "乙蓻",
+"yi3-zi3": "乙姊",
+"yi3-zi4": "乙字",
+"yi3-zi5": "乙子",
+"yi4-zi1": "义兹",
+"yi4-zi2": "义蓻",
+"yi4-zi3": "义姊",
+"yi4-zi4": "义字",
+"yi4-zi5": "义子",
+"huan1-ying1": "欢嘤",
+"huan1-ying2": "欢嬴",
+"huan1-ying3": "欢影",
+"huan1-ying4": "欢媵",
+"huan2-ying1": "圜嘤",
+"huan2-ying2": "圜嬴",
+"huan2-ying3": "圜影",
+"huan2-ying4": "圜媵",
+"huan3-ying1": "缓嘤",
+"huan3-ying2": "缓嬴",
+"huan3-ying3": "缓影",
+"huan3-ying4": "缓媵",
+"huan4-ying1": "唤嘤",
+"huan4-ying2": "唤嬴",
+"huan4-ying3": "唤影",
+"huan4-ying4": "唤媵",
+"mao1-ji1": "猫丌",
+"mao1-ji2": "猫亟",
+"mao1-ji3": "猫几",
+"mao1-ji4": "猫伎",
+"mao2-ji1": "旄丌",
+"mao2-ji2": "旄亟",
+"mao2-ji3": "旄几",
+"mao2-ji4": "旄伎",
+"mao3-ji1": "卯丌",
+"mao3-ji2": "卯亟",
+"mao3-ji3": "卯几",
+"mao3-ji4": "卯伎",
+"mao4-ji1": "冒丌",
+"mao4-ji2": "冒亟",
+"mao4-ji3": "冒几",
+"mao4-ji4": "冒伎",
+"shui2-guo1": "谁呙",
+"shui2-guo2": "谁国",
+"shui2-guo3": "谁果",
+"shui2-guo4": "谁过",
+"shui3-guo1": "水呙",
+"shui3-guo2": "水国",
+"shui3-guo3": "水果",
+"shui3-guo4": "水过",
+"shui4-guo1": "睡呙",
+"shui4-guo2": "睡国",
+"shui4-guo3": "睡果",
+"shui4-guo4": "睡过",
+"han1-yu1": "憨淤",
+"han1-yu2": "憨于",
+"han1-yu3": "憨与",
+"han1-yu4": "憨喻",
+"han1-yu5": "憨澚",
+"han2-yu1": "函淤",
+"han2-yu2": "函于",
+"han2-yu3": "函与",
+"han2-yu4": "函喻",
+"han2-yu5": "函澚",
+"han3-yu1": "喊淤",
+"han3-yu2": "喊于",
+"han3-yu3": "喊与",
+"han3-yu4": "喊喻",
+"han3-yu5": "喊澚",
+"han4-yu1": "悍淤",
+"han4-yu2": "悍于",
+"han4-yu3": "悍与",
+"han4-yu4": "悍喻",
+"han4-yu5": "悍澚",
+"tang1-he1": "汤呵",
+"tang1-he2": "汤何",
+"tang1-he4": "汤壑",
+"tang2-he1": "唐呵",
+"tang2-he2": "唐何",
+"tang2-he4": "唐壑",
+"tang3-he1": "倘呵",
+"tang3-he2": "倘何",
+"tang3-he4": "倘壑",
+"tang4-he1": "烫呵",
+"tang4-he2": "烫何",
+"tang4-he4": "烫壑",
+"wang1-zao1": "汪糟",
+"wang1-zao2": "汪凿",
+"wang1-zao3": "汪早",
+"wang1-zao4": "汪唣",
+"wang2-zao1": "亡糟",
+"wang2-zao2": "亡凿",
+"wang2-zao3": "亡早",
+"wang2-zao4": "亡唣",
+"wang3-zao1": "往糟",
+"wang3-zao2": "往凿",
+"wang3-zao3": "往早",
+"wang3-zao4": "往唣",
+"wang4-zao1": "妄糟",
+"wang4-zao2": "妄凿",
+"wang4-zao3": "妄早",
+"wang4-zao4": "妄唣",
+"qi1-che1": "七砗",
+"qi1-che2": "七𧙝",
+"qi1-che3": "七扯",
+"qi1-che4": "七坼",
+"qi2-che1": "亓砗",
+"qi2-che2": "亓𧙝",
+"qi2-che3": "亓扯",
+"qi2-che4": "亓坼",
+"qi3-che1": "乞砗",
+"qi3-che2": "乞𧙝",
+"qi3-che3": "乞扯",
+"qi3-che4": "乞坼",
+"qi4-che1": "器砗",
+"qi4-che2": "器𧙝",
+"qi4-che3": "器扯",
+"qi4-che4": "器坼",
+"shen1-du1": "伸嘟",
+"shen1-du2": "伸椟",
+"shen1-du3": "伸堵",
+"shen1-du4": "伸妒",
+"shen2-du1": "什嘟",
+"shen2-du2": "什椟",
+"shen2-du3": "什堵",
+"shen2-du4": "什妒",
+"shen3-du1": "哂嘟",
+"shen3-du2": "哂椟",
+"shen3-du3": "哂堵",
+"shen3-du4": "哂妒",
+"shen4-du1": "慎嘟",
+"shen4-du2": "慎椟",
+"shen4-du3": "慎堵",
+"shen4-du4": "慎妒",
+"xi1-zao1": "僖糟",
+"xi1-zao2": "僖凿",
+"xi1-zao3": "僖早",
+"xi1-zao4": "僖唣",
+"xi2-zao1": "习糟",
+"xi2-zao2": "习凿",
+"xi2-zao3": "习早",
+"xi2-zao4": "习唣",
+"xi3-zao1": "喜糟",
+"xi3-zao2": "喜凿",
+"xi3-zao3": "喜早",
+"xi3-zao4": "喜唣",
+"xi4-zao1": "戏糟",
+"xi4-zao2": "戏凿",
+"xi4-zao3": "戏早",
+"xi4-zao4": "戏唣",
+"hong1-hao1": "烘嚆",
+"hong1-hao2": "烘嗥",
+"hong1-hao3": "烘好",
+"hong1-hao4": "烘号",
+"hong2-hao1": "宏嚆",
+"hong2-hao2": "宏嗥",
+"hong2-hao3": "宏好",
+"hong2-hao4": "宏号",
+"hong3-hao1": "哄嚆",
+"hong3-hao2": "哄嗥",
+"hong3-hao3": "哄好",
+"hong3-hao4": "哄号",
+"hong4-hao1": "讧嚆",
+"hong4-hao2": "讧嗥",
+"hong4-hao3": "讧好",
+"hong4-hao4": "讧号",
+"piao1-liang2": "剽凉",
+"piao1-liang3": "剽两",
+"piao1-liang4": "剽亮",
+"piao1-liang5": "剽煷",
+"piao2-liang2": "嫖凉",
+"piao2-liang3": "嫖两",
+"piao2-liang4": "嫖亮",
+"piao2-liang5": "嫖煷",
+"piao3-liang2": "殍凉",
+"piao3-liang3": "殍两",
+"piao3-liang4": "殍亮",
+"piao3-liang5": "殍煷",
+"piao4-liang2": "嘌凉",
+"piao4-liang3": "嘌两",
+"piao4-liang4": "嘌亮",
+"piao4-liang5": "嘌煷",
+"huo1-che1": "劐砗",
+"huo1-che2": "劐𧙝",
+"huo1-che3": "劐扯",
+"huo1-che4": "劐坼",
+"huo2-che1": "活砗",
+"huo2-che2": "活𧙝",
+"huo2-che3": "活扯",
+"huo2-che4": "活坼",
+"huo3-che1": "伙砗",
+"huo3-che2": "伙𧙝",
+"huo3-che3": "伙扯",
+"huo3-che4": "伙坼",
+"huo4-che1": "嚯砗",
+"huo4-che2": "嚯𧙝",
+"huo4-che3": "嚯扯",
+"huo4-che4": "嚯坼",
+"niu1-nai2": "妞㜨",
+"niu1-nai3": "妞乃",
+"niu1-nai4": "妞奈",
+"niu2-nai2": "牛㜨",
+"niu2-nai3": "牛乃",
+"niu2-nai4": "牛奈",
+"niu3-nai2": "忸㜨",
+"niu3-nai3": "忸乃",
+"niu3-nai4": "忸奈",
+"niu4-nai2": "䋴㜨",
+"niu4-nai3": "䋴乃",
+"niu4-nai4": "䋴奈",
+"wang1-jian1": "汪兼",
+"wang1-jian3": "汪俭",
+"wang1-jian4": "汪件",
+"wang1-jian5": "汪橺",
+"wang2-jian1": "亡兼",
+"wang2-jian3": "亡俭",
+"wang2-jian4": "亡件",
+"wang2-jian5": "亡橺",
+"wang3-jian1": "往兼",
+"wang3-jian3": "往俭",
+"wang3-jian4": "往件",
+"wang3-jian5": "往橺",
+"wang4-jian1": "妄兼",
+"wang4-jian3": "妄俭",
+"wang4-jian4": "妄件",
+"wang4-jian5": "妄橺",
+"wang1-shu1": "汪书",
+"wang1-shu2": "汪塾",
+"wang1-shu3": "汪属",
+"wang1-shu4": "汪墅",
+"wang2-shu1": "亡书",
+"wang2-shu2": "亡塾",
+"wang2-shu3": "亡属",
+"wang2-shu4": "亡墅",
+"wang3-shu1": "往书",
+"wang3-shu2": "往塾",
+"wang3-shu3": "往属",
+"wang3-shu4": "往墅",
+"wang4-shu1": "妄书",
+"wang4-shu2": "妄塾",
+"wang4-shu3": "妄属",
+"wang4-shu4": "妄墅",
+"wang1-gui1": "汪傀",
+"wang1-gui3": "汪匦",
+"wang1-gui4": "汪刽",
+"wang2-gui1": "亡傀",
+"wang2-gui3": "亡匦",
+"wang2-gui4": "亡刽",
+"wang3-gui1": "往傀",
+"wang3-gui3": "往匦",
+"wang3-gui4": "往刽",
+"wang4-gui1": "妄傀",
+"wang4-gui3": "妄匦",
+"wang4-gui4": "妄刽",
+"wang1-gen1": "汪根",
+"wang1-gen2": "汪哏",
+"wang1-gen3": "汪艮",
+"wang1-gen4": "汪亘",
+"wang2-gen1": "亡根",
+"wang2-gen2": "亡哏",
+"wang2-gen3": "亡艮",
+"wang2-gen4": "亡亘",
+"wang3-gen1": "往根",
+"wang3-gen2": "往哏",
+"wang3-gen3": "往艮",
+"wang3-gen4": "往亘",
+"wang4-gen1": "妄根",
+"wang4-gen2": "妄哏",
+"wang4-gen3": "妄艮",
+"wang4-gen4": "妄亘",
+"sheng1-ri4": "升日",
+"sheng2-ri4": "绳日",
+"sheng3-ri4": "省日",
+"sheng4-ri4": "剩日",
+"sheng1-huo1": "升劐",
+"sheng1-huo2": "升活",
+"sheng1-huo3": "升伙",
+"sheng1-huo4": "升嚯",
+"sheng2-huo1": "绳劐",
+"sheng2-huo2": "绳活",
+"sheng2-huo3": "绳伙",
+"sheng2-huo4": "绳嚯",
+"sheng3-huo1": "省劐",
+"sheng3-huo2": "省活",
+"sheng3-huo3": "省伙",
+"sheng3-huo4": "省嚯",
+"sheng4-huo1": "剩劐",
+"sheng4-huo2": "剩活",
+"sheng4-huo3": "剩伙",
+"sheng4-huo4": "剩嚯",
+"dian1-ying1": "巅嘤",
+"dian1-ying2": "巅嬴",
+"dian1-ying3": "巅影",
+"dian1-ying4": "巅媵",
+"dian3-ying1": "典嘤",
+"dian3-ying2": "典嬴",
+"dian3-ying3": "典影",
+"dian3-ying4": "典媵",
+"dian4-ying1": "佃嘤",
+"dian4-ying2": "佃嬴",
+"dian4-ying3": "佃影",
+"dian4-ying4": "佃媵",
+"dian1-nao1": "巅孬",
+"dian1-nao2": "巅呶",
+"dian1-nao3": "巅垴",
+"dian1-nao4": "巅淖",
+"dian3-nao1": "典孬",
+"dian3-nao2": "典呶",
+"dian3-nao3": "典垴",
+"dian3-nao4": "典淖",
+"dian4-nao1": "佃孬",
+"dian4-nao2": "佃呶",
+"dian4-nao3": "佃垴",
+"dian4-nao4": "佃淖",
+"dian1-hua1": "巅哗",
+"dian1-hua2": "巅华",
+"dian1-hua4": "巅划",
+"dian3-hua1": "典哗",
+"dian3-hua2": "典华",
+"dian3-hua4": "典划",
+"dian4-hua1": "佃哗",
+"dian4-hua2": "佃华",
+"dian4-hua4": "佃划",
+"bai1-jiu1": "掰啾",
+"bai1-jiu2": "掰㺵",
+"bai1-jiu3": "掰久",
+"bai1-jiu4": "掰僦",
+"bai1-jiu5": "掰𣐤",
+"bai2-jiu1": "白啾",
+"bai2-jiu2": "白㺵",
+"bai2-jiu3": "白久",
+"bai2-jiu4": "白僦",
+"bai2-jiu5": "白𣐤",
+"bai3-jiu1": "佰啾",
+"bai3-jiu2": "佰㺵",
+"bai3-jiu3": "佰久",
+"bai3-jiu4": "佰僦",
+"bai3-jiu5": "佰𣐤",
+"bai4-jiu1": "拜啾",
+"bai4-jiu2": "拜㺵",
+"bai4-jiu3": "拜久",
+"bai4-jiu4": "拜僦",
+"bai4-jiu5": "拜𣐤",
+"sheng1-yong1": "升佣",
+"sheng1-yong2": "升喁",
+"sheng1-yong3": "升俑",
+"sheng1-yong4": "升用",
+"sheng2-yong1": "绳佣",
+"sheng2-yong2": "绳喁",
+"sheng2-yong3": "绳俑",
+"sheng2-yong4": "绳用",
+"sheng3-yong1": "省佣",
+"sheng3-yong2": "省喁",
+"sheng3-yong3": "省俑",
+"sheng3-yong4": "省用",
+"sheng4-yong1": "剩佣",
+"sheng4-yong2": "剩喁",
+"sheng4-yong3": "剩俑",
+"sheng4-yong4": "剩用",
+"yan1-jing1": "嫣京",
+"yan1-jing3": "嫣井",
+"yan1-jing4": "嫣净",
+"yan1-jing5": "嫣燝",
+"yan2-jing1": "严京",
+"yan2-jing3": "严井",
+"yan2-jing4": "严净",
+"yan2-jing5": "严燝",
+"yan3-jing1": "俨京",
+"yan3-jing3": "俨井",
+"yan3-jing4": "俨净",
+"yan3-jing5": "俨燝",
+"yan4-jing1": "厌京",
+"yan4-jing3": "厌井",
+"yan4-jing4": "厌净",
+"yan4-jing5": "厌燝",
+"shi1-heng1": "失亨",
+"shi1-heng2": "失恒",
+"shi1-heng4": "失堼",
+"shi2-heng1": "十亨",
+"shi2-heng2": "十恒",
+"shi2-heng4": "十堼",
+"shi3-heng1": "使亨",
+"shi3-heng2": "使恒",
+"shi3-heng4": "使堼",
+"shi4-heng1": "世亨",
+"shi4-heng2": "世恒",
+"shi4-heng4": "世堼",
+"zu1-guo1": "租呙",
+"zu1-guo2": "租国",
+"zu1-guo3": "租果",
+"zu1-guo4": "租过",
+"zu2-guo1": "卒呙",
+"zu2-guo2": "卒国",
+"zu2-guo3": "卒果",
+"zu2-guo4": "卒过",
+"zu3-guo1": "俎呙",
+"zu3-guo2": "俎国",
+"zu3-guo3": "俎果",
+"zu3-guo4": "俎过",
+"zu4-guo1": "𦵬呙",
+"zu4-guo2": "𦵬国",
+"zu4-guo3": "𦵬果",
+"zu4-guo4": "𦵬过",
+"qin1-guan1": "亲倌",
+"qin1-guan3": "亲管",
+"qin1-guan4": "亲惯",
+"qin2-guan1": "勤倌",
+"qin2-guan3": "勤管",
+"qin2-guan4": "勤惯",
+"qin3-guan1": "寝倌",
+"qin3-guan3": "寝管",
+"qin3-guan4": "寝惯",
+"qin4-guan1": "吣倌",
+"qin4-guan3": "吣管",
+"qin4-guan4": "吣惯",
+"zhang1-dun1": "嫜吨",
+"zhang1-dun3": "嫜盹",
+"zhang1-dun4": "嫜囤",
+"zhang3-dun1": "仉吨",
+"zhang3-dun3": "仉盹",
+"zhang3-dun4": "仉囤",
+"zhang4-dun1": "丈吨",
+"zhang4-dun3": "丈盹",
+"zhang4-dun4": "丈囤",
+"jie1-shu1": "喈书",
+"jie1-shu2": "喈塾",
+"jie1-shu3": "喈属",
+"jie1-shu4": "喈墅",
+"jie2-shu1": "劫书",
+"jie2-shu2": "劫塾",
+"jie2-shu3": "劫属",
+"jie2-shu4": "劫墅",
+"jie3-shu1": "姐书",
+"jie3-shu2": "姐塾",
+"jie3-shu3": "姐属",
+"jie3-shu4": "姐墅",
+"jie4-shu1": "介书",
+"jie4-shu2": "介塾",
+"jie4-shu3": "介属",
+"jie4-shu4": "介墅",
+"mei2-guo1": "媒呙",
+"mei2-guo2": "媒国",
+"mei2-guo3": "媒果",
+"mei2-guo4": "媒过",
+"mei3-guo1": "每呙",
+"mei3-guo2": "每国",
+"mei3-guo3": "每果",
+"mei3-guo4": "每过",
+"mei4-guo1": "妹呙",
+"mei4-guo2": "妹国",
+"mei4-guo3": "妹果",
+"mei4-guo4": "妹过",
+"lao1-shi1": "捞失",
+"lao1-shi2": "捞十",
+"lao1-shi3": "捞使",
+"lao1-shi4": "捞世",
+"lao1-shi5": "捞匙",
+"lao2-shi1": "劳失",
+"lao2-shi2": "劳十",
+"lao2-shi3": "劳使",
+"lao2-shi4": "劳世",
+"lao2-shi5": "劳匙",
+"lao3-shi1": "佬失",
+"lao3-shi2": "佬十",
+"lao3-shi3": "佬使",
+"lao3-shi4": "佬世",
+"lao3-shi5": "佬匙",
+"lao4-shi1": "涝失",
+"lao4-shi2": "涝十",
+"lao4-shi3": "涝使",
+"lao4-shi4": "涝世",
+"lao4-shi5": "涝匙",
+"kao1-shi1": "尻失",
+"kao1-shi2": "尻十",
+"kao1-shi3": "尻使",
+"kao1-shi4": "尻世",
+"kao1-shi5": "尻匙",
+"kao3-shi1": "拷失",
+"kao3-shi2": "拷十",
+"kao3-shi3": "拷使",
+"kao3-shi4": "拷世",
+"kao3-shi5": "拷匙",
+"kao4-shi1": "犒失",
+"kao4-shi2": "犒十",
+"kao4-shi3": "犒使",
+"kao4-shi4": "犒世",
+"kao4-shi5": "犒匙",
+"er2-duo1": "儿咄",
+"er2-duo2": "儿夺",
+"er2-duo3": "儿哚",
+"er2-duo4": "儿剁",
+"er2-duo5": "儿𦕰",
+"er3-duo1": "尔咄",
+"er3-duo2": "尔夺",
+"er3-duo3": "尔哚",
+"er3-duo4": "尔剁",
+"er3-duo5": "尔𦕰",
+"er4-duo1": "二咄",
+"er4-duo2": "二夺",
+"er4-duo3": "二哚",
+"er4-duo4": "二剁",
+"er4-duo5": "二𦕰",
+"nie1-bao1": "捏勹",
+"nie1-bao2": "捏薄",
+"nie1-bao3": "捏保",
+"nie1-bao4": "捏报",
+"nie2-bao1": "㡪勹",
+"nie2-bao2": "㡪薄",
+"nie2-bao3": "㡪保",
+"nie2-bao4": "㡪报",
+"nie3-bao1": "𠈊勹",
+"nie3-bao2": "𠈊薄",
+"nie3-bao3": "𠈊保",
+"nie3-bao4": "𠈊报",
+"nie4-bao1": "啮勹",
+"nie4-bao2": "啮薄",
+"nie4-bao3": "啮保",
+"nie4-bao4": "啮报",
+"hu1-quan1": "乎圈",
+"hu1-quan2": "乎全",
+"hu1-quan3": "乎犬",
+"hu1-quan4": "乎券",
+"hu1-quan5": "乎椦",
+"hu2-quan1": "囫圈",
+"hu2-quan2": "囫全",
+"hu2-quan3": "囫犬",
+"hu2-quan4": "囫券",
+"hu2-quan5": "囫椦",
+"hu3-quan1": "唬圈",
+"hu3-quan2": "唬全",
+"hu3-quan3": "唬犬",
+"hu3-quan4": "唬券",
+"hu3-quan5": "唬椦",
+"hu4-quan1": "互圈",
+"hu4-quan2": "互全",
+"hu4-quan3": "互犬",
+"hu4-quan4": "互券",
+"hu4-quan5": "互椦",
+"jie1-ri4": "喈日",
+"jie2-ri4": "劫日",
+"jie3-ri4": "姐日",
+"jie4-ri4": "介日",
+"hua1-yuan1": "哗冤",
+"hua1-yuan2": "哗元",
+"hua1-yuan3": "哗远",
+"hua1-yuan4": "哗垸",
+"hua2-yuan1": "华冤",
+"hua2-yuan2": "华元",
+"hua2-yuan3": "华远",
+"hua2-yuan4": "华垸",
+"hua4-yuan1": "划冤",
+"hua4-yuan2": "划元",
+"hua4-yuan3": "划远",
+"hua4-yuan4": "划垸",
+"su1-shi1": "稣失",
+"su1-shi2": "稣十",
+"su1-shi3": "稣使",
+"su1-shi4": "稣世",
+"su1-shi5": "稣匙",
+"su2-shi1": "俗失",
+"su2-shi2": "俗十",
+"su2-shi3": "俗使",
+"su2-shi4": "俗世",
+"su2-shi5": "俗匙",
+"su3-shi1": "𣷶失",
+"su3-shi2": "𣷶十",
+"su3-shi3": "𣷶使",
+"su3-shi4": "𣷶世",
+"su3-shi5": "𣷶匙",
+"su4-shi1": "僳失",
+"su4-shi2": "僳十",
+"su4-shi3": "僳使",
+"su4-shi4": "僳世",
+"su4-shi5": "僳匙",
+"su1-zhe1": "稣蜇",
+"su1-zhe2": "稣哲",
+"su1-zhe3": "稣者",
+"su1-zhe4": "稣柘",
+"su1-zhe5": "稣着",
+"su2-zhe1": "俗蜇",
+"su2-zhe2": "俗哲",
+"su2-zhe3": "俗者",
+"su2-zhe4": "俗柘",
+"su2-zhe5": "俗着",
+"su3-zhe1": "𣷶蜇",
+"su3-zhe2": "𣷶哲",
+"su3-zhe3": "𣷶者",
+"su3-zhe4": "𣷶柘",
+"su3-zhe5": "𣷶着",
+"su4-zhe1": "僳蜇",
+"su4-zhe2": "僳哲",
+"su4-zhe3": "僳者",
+"su4-zhe4": "僳柘",
+"su4-zhe5": "僳着",
+"su1-song1": "稣凇",
+"su1-song2": "稣㞞",
+"su1-song3": "稣怂",
+"su1-song4": "稣宋",
+"su2-song1": "俗凇",
+"su2-song2": "俗㞞",
+"su2-song3": "俗怂",
+"su2-song4": "俗宋",
+"su3-song1": "𣷶凇",
+"su3-song2": "𣷶㞞",
+"su3-song3": "𣷶怂",
+"su3-song4": "𣷶宋",
+"su4-song1": "僳凇",
+"su4-song2": "僳㞞",
+"su4-song3": "僳怂",
+"su4-song4": "僳宋",
+"ping1-guo1": "乒呙",
+"ping1-guo2": "乒国",
+"ping1-guo3": "乒果",
+"ping1-guo4": "乒过",
+"ping2-guo1": "凭呙",
+"ping2-guo2": "凭国",
+"ping2-guo3": "凭果",
+"ping2-guo4": "凭过",
+"ping4-guo1": "䀻呙",
+"ping4-guo2": "䀻国",
+"ping4-guo3": "䀻果",
+"ping4-guo4": "䀻过",
+"dong1-huai2": "东徊",
+"dong1-huai4": "东坏",
+"dong3-huai2": "懂徊",
+"dong3-huai4": "懂坏",
+"dong4-huai2": "侗徊",
+"dong4-huai4": "侗坏",
+"lan2-yu1": "兰淤",
+"lan2-yu2": "兰于",
+"lan2-yu3": "兰与",
+"lan2-yu4": "兰喻",
+"lan2-yu5": "兰澚",
+"lan3-yu1": "懒淤",
+"lan3-yu2": "懒于",
+"lan3-yu3": "懒与",
+"lan3-yu4": "懒喻",
+"lan3-yu5": "懒澚",
+"lan4-yu1": "滥淤",
+"lan4-yu2": "滥于",
+"lan4-yu3": "滥与",
+"lan4-yu4": "滥喻",
+"lan4-yu5": "滥澚",
+"cai1-que1": "猜缺",
+"cai1-que2": "猜瘸",
+"cai1-que4": "猜却",
+"cai2-que1": "才缺",
+"cai2-que2": "才瘸",
+"cai2-que4": "才却",
+"cai3-que1": "彩缺",
+"cai3-que2": "彩瘸",
+"cai3-que4": "彩却",
+"cai4-que1": "菜缺",
+"cai4-que2": "菜瘸",
+"cai4-que4": "菜却",
+"xue1-xuan1": "削儇",
+"xue1-xuan2": "削悬",
+"xue1-xuan3": "削癣",
+"xue1-xuan4": "削楦",
+"xue2-xuan1": "学儇",
+"xue2-xuan2": "学悬",
+"xue2-xuan3": "学癣",
+"xue2-xuan4": "学楦",
+"xue3-xuan1": "雪儇",
+"xue3-xuan2": "雪悬",
+"xue3-xuan3": "雪癣",
+"xue3-xuan4": "雪楦",
+"xue4-xuan1": "血儇",
+"xue4-xuan2": "血悬",
+"xue4-xuan3": "血癣",
+"xue4-xuan4": "血楦",
+"yi1-fu1": "一呋",
+"yi1-fu2": "一伏",
+"yi1-fu3": "一俯",
+"yi1-fu4": "一付",
+"yi1-fu5": "一酜",
+"yi2-fu1": "仪呋",
+"yi2-fu2": "仪伏",
+"yi2-fu3": "仪俯",
+"yi2-fu4": "仪付",
+"yi2-fu5": "仪酜",
+"yi3-fu1": "乙呋",
+"yi3-fu2": "乙伏",
+"yi3-fu3": "乙俯",
+"yi3-fu4": "乙付",
+"yi3-fu5": "乙酜",
+"yi4-fu1": "义呋",
+"yi4-fu2": "义伏",
+"yi4-fu3": "义俯",
+"yi4-fu4": "义付",
+"yi4-fu5": "义酜",
+"jue1-de1": "噘嘚",
+"jue1-de2": "噘得",
+"jue1-de5": "噘的",
+"jue2-de1": "倔嘚",
+"jue2-de2": "倔得",
+"jue2-de5": "倔的",
+"jue3-de1": "䞵嘚",
+"jue3-de2": "䞵得",
+"jue3-de5": "䞵的",
+"jue4-de1": "𣨢嘚",
+"jue4-de2": "𣨢得",
+"jue4-de5": "𣨢的",
+"jie1-jin1": "喈今",
+"jie1-jin3": "喈仅",
+"jie1-jin4": "喈劲",
+"jie2-jin1": "劫今",
+"jie2-jin3": "劫仅",
+"jie2-jin4": "劫劲",
+"jie3-jin1": "姐今",
+"jie3-jin3": "姐仅",
+"jie3-jin4": "姐劲",
+"jie4-jin1": "介今",
+"jie4-jin3": "介仅",
+"jie4-jin4": "介劲",
+"ren2-shi1": "人失",
+"ren2-shi2": "人十",
+"ren2-shi3": "人使",
+"ren2-shi4": "人世",
+"ren2-shi5": "人匙",
+"ren3-shi1": "忍失",
+"ren3-shi2": "忍十",
+"ren3-shi3": "忍使",
+"ren3-shi4": "忍世",
+"ren3-shi5": "忍匙",
+"ren4-shi1": "仞失",
+"ren4-shi2": "仞十",
+"ren4-shi3": "仞使",
+"ren4-shi4": "仞世",
+"ren4-shi5": "仞匙",
+"xu1-han1": "吁憨",
+"xu1-han2": "吁函",
+"xu1-han3": "吁喊",
+"xu1-han4": "吁悍",
+"xu1-han5": "吁兯",
+"xu2-han1": "徐憨",
+"xu2-han2": "徐函",
+"xu2-han3": "徐喊",
+"xu2-han4": "徐悍",
+"xu2-han5": "徐兯",
+"xu3-han1": "栩憨",
+"xu3-han2": "栩函",
+"xu3-han3": "栩喊",
+"xu3-han4": "栩悍",
+"xu3-han5": "栩兯",
+"xu4-han1": "勖憨",
+"xu4-han2": "勖函",
+"xu4-han3": "勖喊",
+"xu4-han4": "勖悍",
+"xu4-han5": "勖兯",
+"yu1-yan1": "淤嫣",
+"yu1-yan2": "淤严",
+"yu1-yan3": "淤俨",
+"yu1-yan4": "淤厌",
+"yu2-yan1": "于嫣",
+"yu2-yan2": "于严",
+"yu2-yan3": "于俨",
+"yu2-yan4": "于厌",
+"yu3-yan1": "与嫣",
+"yu3-yan2": "与严",
+"yu3-yan3": "与俨",
+"yu3-yan4": "与厌",
+"yu4-yan1": "喻嫣",
+"yu4-yan2": "喻严",
+"yu4-yan3": "喻俨",
+"yu4-yan4": "喻厌",
+"qing1-jia1": "倾佳",
+"qing1-jia2": "倾恝",
+"qing1-jia3": "倾假",
+"qing1-jia4": "倾价",
+"qing2-jia1": "情佳",
+"qing2-jia2": "情恝",
+"qing2-jia3": "情假",
+"qing2-jia4": "情价",
+"qing3-jia1": "苘佳",
+"qing3-jia2": "苘恝",
+"qing3-jia3": "苘假",
+"qing3-jia4": "苘价",
+"qing4-jia1": "庆佳",
+"qing4-jia2": "庆恝",
+"qing4-jia3": "庆假",
+"qing4-jia4": "庆价",
+"he1-zhu1": "呵侏",
+"he1-zhu2": "呵烛",
+"he1-zhu3": "呵丶",
+"he1-zhu4": "呵伫",
+"he2-zhu1": "何侏",
+"he2-zhu2": "何烛",
+"he2-zhu3": "何丶",
+"he2-zhu4": "何伫",
+"he4-zhu1": "壑侏",
+"he4-zhu2": "壑烛",
+"he4-zhu3": "壑丶",
+"he4-zhu4": "壑伫",
+"zhao1-kui1": "啁亏",
+"zhao1-kui2": "啁喹",
+"zhao1-kui3": "啁跬",
+"zhao1-kui4": "啁匮",
+"zhao3-kui1": "找亏",
+"zhao3-kui2": "找喹",
+"zhao3-kui3": "找跬",
+"zhao3-kui4": "找匮",
+"zhao4-kui1": "兆亏",
+"zhao4-kui2": "兆喹",
+"zhao4-kui3": "兆跬",
+"zhao4-kui4": "兆匮",
+"zhao1-ding1": "啁丁",
+"zhao1-ding3": "啁顶",
+"zhao1-ding4": "啁啶",
+"zhao3-ding1": "找丁",
+"zhao3-ding3": "找顶",
+"zhao3-ding4": "找啶",
+"zhao4-ding1": "兆丁",
+"zhao4-ding3": "兆顶",
+"zhao4-ding4": "兆啶",
+"qi1-chuang1": "七疮",
+"qi1-chuang2": "七幢",
+"qi1-chuang3": "七闯",
+"qi1-chuang4": "七创",
+"qi2-chuang1": "亓疮",
+"qi2-chuang2": "亓幢",
+"qi2-chuang3": "亓闯",
+"qi2-chuang4": "亓创",
+"qi3-chuang1": "乞疮",
+"qi3-chuang2": "乞幢",
+"qi3-chuang3": "乞闯",
+"qi3-chuang4": "乞创",
+"qi4-chuang1": "器疮",
+"qi4-chuang2": "器幢",
+"qi4-chuang3": "器闯",
+"qi4-chuang4": "器创",
+"qi1-fei1": "七啡",
+"qi1-fei2": "七淝",
+"qi1-fei3": "七匪",
+"qi1-fei4": "七吠",
+"qi2-fei1": "亓啡",
+"qi2-fei2": "亓淝",
+"qi2-fei3": "亓匪",
+"qi2-fei4": "亓吠",
+"qi3-fei1": "乞啡",
+"qi3-fei2": "乞淝",
+"qi3-fei3": "乞匪",
+"qi3-fei4": "乞吠",
+"qi4-fei1": "器啡",
+"qi4-fei2": "器淝",
+"qi4-fei3": "器匪",
+"qi4-fei4": "器吠",
+"zu1-qiu1": "租丘",
+"zu1-qiu2": "租俅",
+"zu1-qiu3": "租糗",
+"zu1-qiu4": "租䟬",
+"zu2-qiu1": "卒丘",
+"zu2-qiu2": "卒俅",
+"zu2-qiu3": "卒糗",
+"zu2-qiu4": "卒䟬",
+"zu3-qiu1": "俎丘",
+"zu3-qiu2": "俎俅",
+"zu3-qiu3": "俎糗",
+"zu3-qiu4": "俎䟬",
+"zu4-qiu1": "𦵬丘",
+"zu4-qiu2": "𦵬俅",
+"zu4-qiu3": "𦵬糗",
+"zu4-qiu4": "𦵬䟬",
+"pao1-bu1": "抛晡",
+"pao1-bu2": "抛醭",
+"pao1-bu3": "抛卟",
+"pao1-bu4": "抛不",
+"pao2-bu1": "刨晡",
+"pao2-bu2": "刨醭",
+"pao2-bu3": "刨卟",
+"pao2-bu4": "刨不",
+"pao3-bu1": "跑晡",
+"pao3-bu2": "跑醭",
+"pao3-bu3": "跑卟",
+"pao3-bu4": "跑不",
+"pao4-bu1": "泡晡",
+"pao4-bu2": "泡醭",
+"pao4-bu3": "泡卟",
+"pao4-bu4": "泡不",
+"tiao1-wu1": "佻乌",
+"tiao1-wu2": "佻吴",
+"tiao1-wu3": "佻五",
+"tiao1-wu4": "佻兀",
+"tiao1-wu5": "佻錻",
+"tiao2-wu1": "条乌",
+"tiao2-wu2": "条吴",
+"tiao2-wu3": "条五",
+"tiao2-wu4": "条兀",
+"tiao2-wu5": "条錻",
+"tiao3-wu1": "窕乌",
+"tiao3-wu2": "窕吴",
+"tiao3-wu3": "窕五",
+"tiao3-wu4": "窕兀",
+"tiao3-wu5": "窕錻",
+"tiao4-wu1": "眺乌",
+"tiao4-wu2": "眺吴",
+"tiao4-wu3": "眺五",
+"tiao4-wu4": "眺兀",
+"tiao4-wu5": "眺錻",
+"shen1-ti1": "伸剔",
+"shen1-ti2": "伸啼",
+"shen1-ti3": "伸体",
+"shen1-ti4": "伸倜",
+"shen2-ti1": "什剔",
+"shen2-ti2": "什啼",
+"shen2-ti3": "什体",
+"shen2-ti4": "什倜",
+"shen3-ti1": "哂剔",
+"shen3-ti2": "哂啼",
+"shen3-ti3": "哂体",
+"shen3-ti4": "哂倜",
+"shen4-ti1": "慎剔",
+"shen4-ti2": "慎啼",
+"shen4-ti3": "慎体",
+"shen4-ti4": "慎倜",
+"che1-zhan1": "砗旃",
+"che1-zhan2": "砗讝",
+"che1-zhan3": "砗展",
+"che1-zhan4": "砗占",
+"che2-zhan1": "𧙝旃",
+"che2-zhan2": "𧙝讝",
+"che2-zhan3": "𧙝展",
+"che2-zhan4": "𧙝占",
+"che3-zhan1": "扯旃",
+"che3-zhan2": "扯讝",
+"che3-zhan3": "扯展",
+"che3-zhan4": "扯占",
+"che4-zhan1": "坼旃",
+"che4-zhan2": "坼讝",
+"che4-zhan3": "坼展",
+"che4-zhan4": "坼占",
+"deng1-yu1": "噔淤",
+"deng1-yu2": "噔于",
+"deng1-yu3": "噔与",
+"deng1-yu4": "噔喻",
+"deng1-yu5": "噔澚",
+"deng3-yu1": "戥淤",
+"deng3-yu2": "戥于",
+"deng3-yu3": "戥与",
+"deng3-yu4": "戥喻",
+"deng3-yu5": "戥澚",
+"deng4-yu1": "凳淤",
+"deng4-yu2": "凳于",
+"deng4-yu3": "凳与",
+"deng4-yu4": "凳喻",
+"deng4-yu5": "凳澚",
+"you1-ju1": "优居",
+"you1-ju2": "优局",
+"you1-ju3": "优举",
+"you1-ju4": "优俱",
+"you1-ju5": "优爠",
+"you2-ju1": "尢居",
+"you2-ju2": "尢局",
+"you2-ju3": "尢举",
+"you2-ju4": "尢俱",
+"you2-ju5": "尢爠",
+"you3-ju1": "卣居",
+"you3-ju2": "卣局",
+"you3-ju3": "卣举",
+"you3-ju4": "卣俱",
+"you3-ju5": "卣爠",
+"you4-ju1": "佑居",
+"you4-ju2": "佑局",
+"you4-ju3": "佑举",
+"you4-ju4": "佑俱",
+"you4-ju5": "佑爠",
+"you1-piao1": "优剽",
+"you1-piao2": "优嫖",
+"you1-piao3": "优殍",
+"you1-piao4": "优嘌",
+"you2-piao1": "尢剽",
+"you2-piao2": "尢嫖",
+"you2-piao3": "尢殍",
+"you2-piao4": "尢嘌",
+"you3-piao1": "卣剽",
+"you3-piao2": "卣嫖",
+"you3-piao3": "卣殍",
+"you3-piao4": "卣嘌",
+"you4-piao1": "佑剽",
+"you4-piao2": "佑嫖",
+"you4-piao3": "佑殍",
+"you4-piao4": "佑嘌",
+"tie1-xuan1": "帖儇",
+"tie1-xuan2": "帖悬",
+"tie1-xuan3": "帖癣",
+"tie1-xuan4": "帖楦",
+"tie2-xuan1": "䩞儇",
+"tie2-xuan2": "䩞悬",
+"tie2-xuan3": "䩞癣",
+"tie2-xuan4": "䩞楦",
+"tie3-xuan1": "铁儇",
+"tie3-xuan2": "铁悬",
+"tie3-xuan3": "铁癣",
+"tie3-xuan4": "铁楦",
+"tie4-xuan1": "餮儇",
+"tie4-xuan2": "餮悬",
+"tie4-xuan3": "餮癣",
+"tie4-xuan4": "餮楦",
+"qian1-bi1": "仟逼",
+"qian1-bi2": "仟荸",
+"qian1-bi3": "仟俾",
+"qian1-bi4": "仟哔",
+"qian2-bi1": "乾逼",
+"qian2-bi2": "乾荸",
+"qian2-bi3": "乾俾",
+"qian2-bi4": "乾哔",
+"qian3-bi1": "凵逼",
+"qian3-bi2": "凵荸",
+"qian3-bi3": "凵俾",
+"qian3-bi4": "凵哔",
+"qian4-bi1": "倩逼",
+"qian4-bi2": "倩荸",
+"qian4-bi3": "倩俾",
+"qian4-bi4": "倩哔",
+"yin1-hang1": "喑夯",
+"yin1-hang2": "喑杭",
+"yin1-hang4": "喑沆",
+"yin2-hang1": "吟夯",
+"yin2-hang2": "吟杭",
+"yin2-hang4": "吟沆",
+"yin3-hang1": "吲夯",
+"yin3-hang2": "吲杭",
+"yin3-hang4": "吲沆",
+"yin4-hang1": "印夯",
+"yin4-hang2": "印杭",
+"yin4-hang4": "印沆",
+"yang1-guang1": "央光",
+"yang1-guang3": "央广",
+"yang1-guang4": "央逛",
+"yang1-guang5": "央欟",
+"yang2-guang1": "佯光",
+"yang2-guang3": "佯广",
+"yang2-guang4": "佯逛",
+"yang2-guang5": "佯欟",
+"yang3-guang1": "仰光",
+"yang3-guang3": "仰广",
+"yang3-guang4": "仰逛",
+"yang3-guang5": "仰欟",
+"yang4-guang1": "怏光",
+"yang4-guang3": "怏广",
+"yang4-guang4": "怏逛",
+"yang4-guang5": "怏欟",
+"lu1-you1": "噜优",
+"lu1-you2": "噜尢",
+"lu1-you3": "噜卣",
+"lu1-you4": "噜佑",
+"lu1-you5": "噜蒏",
+"lu2-you1": "卢优",
+"lu2-you2": "卢尢",
+"lu2-you3": "卢卣",
+"lu2-you4": "卢佑",
+"lu2-you5": "卢蒏",
+"lu3-you1": "卤优",
+"lu3-you2": "卤尢",
+"lu3-you3": "卤卣",
+"lu3-you4": "卤佑",
+"lu3-you5": "卤蒏",
+"lu4-you1": "录优",
+"lu4-you2": "录尢",
+"lu4-you3": "录卣",
+"lu4-you4": "录佑",
+"lu4-you5": "录蒏",
+"chen1-liang2": "嗔凉",
+"chen1-liang3": "嗔两",
+"chen1-liang4": "嗔亮",
+"chen1-liang5": "嗔煷",
+"chen2-liang2": "宸凉",
+"chen2-liang3": "宸两",
+"chen2-liang4": "宸亮",
+"chen2-liang5": "宸煷",
+"chen3-liang2": "碜凉",
+"chen3-liang3": "碜两",
+"chen3-liang4": "碜亮",
+"chen3-liang5": "碜煷",
+"chen4-liang2": "榇凉",
+"chen4-liang3": "榇两",
+"chen4-liang4": "榇亮",
+"chen4-liang5": "榇煷",
+"mian2-bao1": "宀勹",
+"mian2-bao2": "宀薄",
+"mian2-bao3": "宀保",
+"mian2-bao4": "宀报",
+"mian3-bao1": "免勹",
+"mian3-bao2": "免薄",
+"mian3-bao3": "免保",
+"mian3-bao4": "免报",
+"mian4-bao1": "面勹",
+"mian4-bao2": "面薄",
+"mian4-bao3": "面保",
+"mian4-bao4": "面报",
+"mian2-tiao1": "宀佻",
+"mian2-tiao2": "宀条",
+"mian2-tiao3": "宀窕",
+"mian2-tiao4": "宀眺",
+"mian2-tiao5": "宀螩",
+"mian3-tiao1": "免佻",
+"mian3-tiao2": "免条",
+"mian3-tiao3": "免窕",
+"mian3-tiao4": "免眺",
+"mian3-tiao5": "免螩",
+"mian4-tiao1": "面佻",
+"mian4-tiao2": "面条",
+"mian4-tiao3": "面窕",
+"mian4-tiao4": "面眺",
+"mian4-tiao5": "面螩",
+"han1-qi1": "憨七",
+"han1-qi2": "憨亓",
+"han1-qi3": "憨乞",
+"han1-qi4": "憨器",
+"han1-qi5": "憨簯",
+"han2-qi1": "函七",
+"han2-qi2": "函亓",
+"han2-qi3": "函乞",
+"han2-qi4": "函器",
+"han2-qi5": "函簯",
+"han3-qi1": "喊七",
+"han3-qi2": "喊亓",
+"han3-qi3": "喊乞",
+"han3-qi4": "喊器",
+"han3-qi5": "喊簯",
+"han4-qi1": "悍七",
+"han4-qi2": "悍亓",
+"han4-qi3": "悍乞",
+"han4-qi4": "悍器",
+"han4-qi5": "悍簯",
+"yin1-yue1": "喑曰",
+"yin1-yue3": "喑噦",
+"yin1-yue4": "喑刖",
+"yin2-yue1": "吟曰",
+"yin2-yue3": "吟噦",
+"yin2-yue4": "吟刖",
+"yin3-yue1": "吲曰",
+"yin3-yue3": "吲噦",
+"yin3-yue4": "吲刖",
+"yin4-yue1": "印曰",
+"yin4-yue3": "印噦",
+"yin4-yue4": "印刖",
+"fei1-ji1": "啡丌",
+"fei1-ji2": "啡亟",
+"fei1-ji3": "啡几",
+"fei1-ji4": "啡伎",
+"fei2-ji1": "淝丌",
+"fei2-ji2": "淝亟",
+"fei2-ji3": "淝几",
+"fei2-ji4": "淝伎",
+"fei3-ji1": "匪丌",
+"fei3-ji2": "匪亟",
+"fei3-ji3": "匪几",
+"fei3-ji4": "匪伎",
+"fei4-ji1": "吠丌",
+"fei4-ji2": "吠亟",
+"fei4-ji3": "吠几",
+"fei4-ji4": "吠伎",
+"ma1-yu1": "妈淤",
+"ma1-yu2": "妈于",
+"ma1-yu3": "妈与",
+"ma1-yu4": "妈喻",
+"ma1-yu5": "妈澚",
+"ma2-yu1": "蟆淤",
+"ma2-yu2": "蟆于",
+"ma2-yu3": "蟆与",
+"ma2-yu4": "蟆喻",
+"ma2-yu5": "蟆澚",
+"ma3-yu1": "玛淤",
+"ma3-yu2": "玛于",
+"ma3-yu3": "玛与",
+"ma3-yu4": "玛喻",
+"ma3-yu5": "玛澚",
+"ma4-yu1": "唛淤",
+"ma4-yu2": "唛于",
+"ma4-yu3": "唛与",
+"ma4-yu4": "唛喻",
+"ma4-yu5": "唛澚",
+"gao1-gong1": "槔供",
+"gao1-gong3": "槔巩",
+"gao1-gong4": "槔共",
+"gao1-gong5": "槔慐",
+"gao3-gong1": "搞供",
+"gao3-gong3": "搞巩",
+"gao3-gong4": "搞共",
+"gao3-gong5": "搞慐",
+"gao4-gong1": "告供",
+"gao4-gong3": "告巩",
+"gao4-gong4": "告共",
+"gao4-gong5": "告慐",
+"qi1-tai1": "七胎",
+"qi1-tai2": "七台",
+"qi1-tai3": "七㘆",
+"qi1-tai4": "七太",
+"qi1-tai5": "七粏",
+"qi2-tai1": "亓胎",
+"qi2-tai2": "亓台",
+"qi2-tai3": "亓㘆",
+"qi2-tai4": "亓太",
+"qi2-tai5": "亓粏",
+"qi3-tai1": "乞胎",
+"qi3-tai2": "乞台",
+"qi3-tai3": "乞㘆",
+"qi3-tai4": "乞太",
+"qi3-tai5": "乞粏",
+"qi4-tai1": "器胎",
+"qi4-tai2": "器台",
+"qi4-tai3": "器㘆",
+"qi4-tai4": "器太",
+"qi4-tai5": "器粏"
+},
+"words": {
+"丁谓": {
+"py": [
+"ding",
+"wei"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"上学": {
+"py": [
+"shang",
+"xue"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"上班": {
+"py": [
+"shang",
+"ban"
+],
+"gaps": [
+"1-2",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"4-2"
+]
+},
+"上课": {
+"py": [
+"shang",
+"ke"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"丘濬": {
+"py": [
+"qiu",
+"jun"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"东西": {
+"py": [
+"dong",
+"xi"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"中国": {
+"py": [
+"zhong",
+"guo"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"于谦": {
+"py": [
+"yu",
+"qian"
+],
+"gaps": []
+},
+"什么": {
+"py": [
+"shen",
+"me"
+],
+"gaps": [
+"1-2",
+"1-3",
+"1-4",
+"2-2",
+"2-3",
+"2-4",
+"3-2",
+"3-3",
+"3-4",
+"4-2",
+"4-3",
+"4-4"
+]
+},
+"今天": {
+"py": [
+"jin",
+"tian"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"余玠": {
+"py": [
+"yu",
+"jie"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"你好": {
+"py": [
+"ni",
+"hao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"使用": {
+"py": [
+"shi",
+"yong"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"先生": {
+"py": [
+"xian",
+"sheng"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"关系": {
+"py": [
+"guan",
+"xi"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"再见": {
+"py": [
+"zai",
+"jian"
+],
+"gaps": [
+"1-2",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"4-2"
+]
+},
+"农村": {
+"py": [
+"nong",
+"cun"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"冯胜": {
+"py": [
+"feng",
+"sheng"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"刘吉": {
+"py": [
+"liu",
+"ji"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"刘基": {
+"py": [
+"liu",
+"ji"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"刘敞": {
+"py": [
+"liu",
+"chang"
+],
+"gaps": []
+},
+"北京": {
+"py": [
+"bei",
+"jing"
+],
+"gaps": [
+"1-2",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"4-2"
+]
+},
+"医生": {
+"py": [
+"yi",
+"sheng"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"史浩": {
+"py": [
+"shi",
+"hao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"叶适": {
+"py": [
+"ye",
+"shi"
+],
+"gaps": []
+},
+"名字": {
+"py": [
+"ming",
+"zi"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"后天": {
+"py": [
+"hou",
+"tian"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"后来": {
+"py": [
+"hou",
+"lai"
+],
+"gaps": [
+"1-1",
+"1-5",
+"2-1",
+"2-5",
+"3-1",
+"3-5",
+"4-1",
+"4-5"
+]
+},
+"告诉": {
+"py": [
+"gao",
+"su"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"咖啡": {
+"py": [
+"ka",
+"fei"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-1",
+"4-2",
+"4-3",
+"4-4",
+"4-5"
+]
+},
+"商店": {
+"py": [
+"shang",
+"dian"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"商辂": {
+"py": [
+"shang",
+"lu"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"啤酒": {
+"py": [
+"pi",
+"jiu"
+],
+"gaps": []
+},
+"喜欢": {
+"py": [
+"xi",
+"huan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"图片": {
+"py": [
+"tu",
+"pian"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"复习": {
+"py": [
+"fu",
+"xi"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"夏竦": {
+"py": [
+"xia",
+"song"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"夏言": {
+"py": [
+"xia",
+"yan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"大学": {
+"py": [
+"da",
+"xue"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"大家": {
+"py": [
+"da",
+"jia"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"头脑": {
+"py": [
+"tou",
+"nao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"孙觌": {
+"py": [
+"sun",
+"di"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-1",
+"4-2",
+"4-3",
+"4-4",
+"4-5"
+]
+},
+"孟珙": {
+"py": [
+"meng",
+"gong"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"学习": {
+"py": [
+"xue",
+"xi"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"学校": {
+"py": [
+"xue",
+"xiao"
+],
+"gaps": []
+},
+"宋濂": {
+"py": [
+"song",
+"lian"
+],
+"gaps": [
+"1-1",
+"1-5",
+"2-1",
+"2-5",
+"3-1",
+"3-5",
+"4-1",
+"4-5"
+]
+},
+"完成": {
+"py": [
+"wan",
+"cheng"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"宗泽": {
+"py": [
+"zong",
+"ze"
+],
+"gaps": [
+"1-1",
+"1-3",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-1",
+"3-3",
+"4-1",
+"4-3"
+]
+},
+"客气": {
+"py": [
+"ke",
+"qi"
+],
+"gaps": []
+},
+"家庭": {
+"py": [
+"jia",
+"ting"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"寇准": {
+"py": [
+"kou",
+"zhun"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"富弼": {
+"py": [
+"fu",
+"bi"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"尤袤": {
+"py": [
+"you",
+"mao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"工作": {
+"py": [
+"gong",
+"zuo"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"工厂": {
+"py": [
+"gong",
+"chang"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"广场": {
+"py": [
+"guang",
+"chang"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"开始": {
+"py": [
+"kai",
+"shi"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"张栻": {
+"py": [
+"zhang",
+"shi"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"张浚": {
+"py": [
+"zhang",
+"jun"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"张耒": {
+"py": [
+"zhang",
+"lei"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"彭时": {
+"py": [
+"peng",
+"shi"
+],
+"gaps": []
+},
+"徐渭": {
+"py": [
+"xu",
+"wei"
+],
+"gaps": []
+},
+"徐阶": {
+"py": [
+"xu",
+"jie"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"快乐": {
+"py": [
+"kuai",
+"le"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-3",
+"4-2",
+"4-3"
+]
+},
+"意思": {
+"py": [
+"yi",
+"si"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"我们": {
+"py": [
+"wo",
+"men"
+],
+"gaps": [
+"1-3",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-3",
+"4-3"
+]
+},
+"房间": {
+"py": [
+"fang",
+"jian"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"手机": {
+"py": [
+"shou",
+"ji"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"手表": {
+"py": [
+"shou",
+"biao"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"报纸": {
+"py": [
+"bao",
+"zhi"
+],
+"gaps": []
+},
+"教室": {
+"py": [
+"jiao",
+"shi"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"方法": {
+"py": [
+"fang",
+"fa"
+],
+"gaps": []
+},
+"旅行": {
+"py": [
+"lv",
+"xing"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"时候": {
+"py": [
+"shi",
+"hou"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"时间": {
+"py": [
+"shi",
+"jian"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"明天": {
+"py": [
+"ming",
+"tian"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"星期": {
+"py": [
+"xing",
+"qi"
+],
+"gaps": []
+},
+"晏殊": {
+"py": [
+"yan",
+"shu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"曾巩": {
+"py": [
+"ceng",
+"gong"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5",
+"4-2"
+]
+},
+"曾布": {
+"py": [
+"ceng",
+"bu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5",
+"4-5"
+]
+},
+"朋友": {
+"py": [
+"peng",
+"you"
+],
+"gaps": []
+},
+"朱弁": {
+"py": [
+"zhu",
+"bian"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"朱熹": {
+"py": [
+"zhu",
+"xi"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"李光": {
+"py": [
+"li",
+"guang"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"李沆": {
+"py": [
+"li",
+"hang"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-3",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"李焘": {
+"py": [
+"li",
+"dao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"李纲": {
+"py": [
+"li",
+"gang"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"李贤": {
+"py": [
+"li",
+"xian"
+],
+"gaps": []
+},
+"李迪": {
+"py": [
+"li",
+"di"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"杜杲": {
+"py": [
+"du",
+"gao"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"杨涟": {
+"py": [
+"yang",
+"lian"
+],
+"gaps": [
+"1-1",
+"1-5",
+"2-1",
+"2-5",
+"3-1",
+"3-5",
+"4-1",
+"4-5"
+]
+},
+"杨溥": {
+"py": [
+"yang",
+"pu"
+],
+"gaps": []
+},
+"杨荣": {
+"py": [
+"yang",
+"rong"
+],
+"gaps": [
+"1-4",
+"2-4",
+"3-4",
+"4-4"
+]
+},
+"桌子": {
+"py": [
+"zhuo",
+"zi"
+],
+"gaps": [
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5"
+]
+},
+"椅子": {
+"py": [
+"yi",
+"zi"
+],
+"gaps": []
+},
+"欢迎": {
+"py": [
+"huan",
+"ying"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"毛纪": {
+"py": [
+"mao",
+"ji"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"水果": {
+"py": [
+"shui",
+"guo"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"汉语": {
+"py": [
+"han",
+"yu"
+],
+"gaps": []
+},
+"汤和": {
+"py": [
+"tang",
+"he"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-3",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"汪藻": {
+"py": [
+"wang",
+"zao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"汽车": {
+"py": [
+"qi",
+"che"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"沈度": {
+"py": [
+"shen",
+"du"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"洗澡": {
+"py": [
+"xi",
+"zao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"洪皓": {
+"py": [
+"hong",
+"hao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"漂亮": {
+"py": [
+"piao",
+"liang"
+],
+"gaps": [
+"1-1",
+"2-1",
+"3-1",
+"4-1"
+]
+},
+"火车": {
+"py": [
+"huo",
+"che"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"牛奶": {
+"py": [
+"niu",
+"nai"
+],
+"gaps": [
+"1-1",
+"1-5",
+"2-1",
+"2-5",
+"3-1",
+"3-5",
+"4-1",
+"4-5"
+]
+},
+"王坚": {
+"py": [
+"wang",
+"jian"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"王恕": {
+"py": [
+"wang",
+"shu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"王珪": {
+"py": [
+"wang",
+"gui"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"王艮": {
+"py": [
+"wang",
+"gen"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"生日": {
+"py": [
+"sheng",
+"ri"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-5",
+"4-1",
+"4-2",
+"4-3",
+"4-5"
+]
+},
+"生活": {
+"py": [
+"sheng",
+"huo"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"电影": {
+"py": [
+"dian",
+"ying"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"电脑": {
+"py": [
+"dian",
+"nao"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"电话": {
+"py": [
+"dian",
+"hua"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"白酒": {
+"py": [
+"bai",
+"jiu"
+],
+"gaps": []
+},
+"盛庸": {
+"py": [
+"sheng",
+"yong"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"眼睛": {
+"py": [
+"yan",
+"jing"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"眼镜": {
+"py": [
+"yan",
+"jing"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"石亨": {
+"py": [
+"shi",
+"heng"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-3",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"祖国": {
+"py": [
+"zu",
+"guo"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"秦观": {
+"py": [
+"qin",
+"guan"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"章惇": {
+"py": [
+"zhang",
+"dun"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"结束": {
+"py": [
+"jie",
+"shu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"美国": {
+"py": [
+"mei",
+"guo"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"老师": {
+"py": [
+"lao",
+"shi"
+],
+"gaps": []
+},
+"考试": {
+"py": [
+"kao",
+"shi"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"耳朵": {
+"py": [
+"er",
+"duo"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"聂豹": {
+"py": [
+"nie",
+"bao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"胡铨": {
+"py": [
+"hu",
+"quan"
+],
+"gaps": []
+},
+"节日": {
+"py": [
+"jie",
+"ri"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-5",
+"4-1",
+"4-2",
+"4-3",
+"4-5"
+]
+},
+"花园": {
+"py": [
+"hua",
+"yuan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5",
+"4-5"
+]
+},
+"苏轼": {
+"py": [
+"su",
+"shi"
+],
+"gaps": []
+},
+"苏辙": {
+"py": [
+"su",
+"zhe"
+],
+"gaps": []
+},
+"苏颂": {
+"py": [
+"su",
+"song"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"苹果": {
+"py": [
+"ping",
+"guo"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5",
+"4-5"
+]
+},
+"董槐": {
+"py": [
+"dong",
+"huai"
+],
+"gaps": [
+"1-1",
+"1-3",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-1",
+"3-3",
+"3-5",
+"4-1",
+"4-3",
+"4-5"
+]
+},
+"蓝玉": {
+"py": [
+"lan",
+"yu"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"蔡确": {
+"py": [
+"cai",
+"que"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-3",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"薛瑄": {
+"py": [
+"xue",
+"xuan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"衣服": {
+"py": [
+"yi",
+"fu"
+],
+"gaps": []
+},
+"觉得": {
+"py": [
+"jue",
+"de"
+],
+"gaps": [
+"1-3",
+"1-4",
+"2-3",
+"2-4",
+"3-3",
+"3-4",
+"4-3",
+"4-4"
+]
+},
+"解缙": {
+"py": [
+"jie",
+"jin"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"认识": {
+"py": [
+"ren",
+"shi"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"许翰": {
+"py": [
+"xu",
+"han"
+],
+"gaps": []
+},
+"语言": {
+"py": [
+"yu",
+"yan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"请假": {
+"py": [
+"qing",
+"jia"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"贺铸": {
+"py": [
+"he",
+"zhu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-1",
+"3-2",
+"3-3",
+"3-4",
+"3-5",
+"4-5"
+]
+},
+"赵葵": {
+"py": [
+"zhao",
+"kui"
+],
+"gaps": [
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"赵鼎": {
+"py": [
+"zhao",
+"ding"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"起床": {
+"py": [
+"qi",
+"chuang"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"起飞": {
+"py": [
+"qi",
+"fei"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"足球": {
+"py": [
+"zu",
+"qiu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"跑步": {
+"py": [
+"pao",
+"bu"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"跳舞": {
+"py": [
+"tiao",
+"wu"
+],
+"gaps": []
+},
+"身体": {
+"py": [
+"shen",
+"ti"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"车站": {
+"py": [
+"che",
+"zhan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"邓愈": {
+"py": [
+"deng",
+"yu"
+],
+"gaps": [
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5"
+]
+},
+"邮局": {
+"py": [
+"you",
+"ju"
+],
+"gaps": []
+},
+"邮票": {
+"py": [
+"you",
+"piao"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"铁铉": {
+"py": [
+"tie",
+"xuan"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"铅笔": {
+"py": [
+"qian",
+"bi"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"银行": {
+"py": [
+"yin",
+"hang"
+],
+"gaps": [
+"1-3",
+"1-5",
+"2-3",
+"2-5",
+"3-3",
+"3-5",
+"4-3",
+"4-5"
+]
+},
+"阳光": {
+"py": [
+"yang",
+"guang"
+],
+"gaps": [
+"1-2",
+"2-2",
+"3-2",
+"4-2"
+]
+},
+"陆游": {
+"py": [
+"lu",
+"you"
+],
+"gaps": []
+},
+"陈亮": {
+"py": [
+"chen",
+"liang"
+],
+"gaps": [
+"1-1",
+"2-1",
+"3-1",
+"4-1"
+]
+},
+"面包": {
+"py": [
+"mian",
+"bao"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"面条": {
+"py": [
+"mian",
+"tiao"
+],
+"gaps": [
+"1-1",
+"1-2",
+"1-3",
+"1-4",
+"1-5"
+]
+},
+"韩琦": {
+"py": [
+"han",
+"qi"
+],
+"gaps": []
+},
+"音乐": {
+"py": [
+"yin",
+"yue"
+],
+"gaps": [
+"1-2",
+"1-5",
+"2-2",
+"2-5",
+"3-2",
+"3-5",
+"4-2",
+"4-5"
+]
+},
+"飞机": {
+"py": [
+"fei",
+"ji"
+],
+"gaps": [
+"1-5",
+"2-5",
+"3-5",
+"4-5"
+]
+},
+"马愉": {
+"py": [
+"ma",
+"yu"
+],
+"gaps": []
+},
+"高拱": {
+"py": [
+"gao",
+"gong"
+],
+"gaps": [
+"1-2",
+"2-1",
+"2-2",
+"2-3",
+"2-4",
+"2-5",
+"3-2",
+"4-2"
+]
+},
+"齐泰": {
+"py": [
+"qi",
+"tai"
+],
+"gaps": []
+}
+}
+}

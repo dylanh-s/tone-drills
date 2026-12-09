@@ -57,14 +57,31 @@ python tone_drill.py --mode generate   # caches audio for every word/voice
 It skips clips that already exist. The web app only reads the `+0` (0% speed)
 folder.
 
+**3. Compare mode —** after a wrong answer the drill can play the word's own
+syllables spoken with the *guessed* tones (the **▶ hear your tones** button / key
+`g`). Those clips are keyed by pinyin under `questions/+0/<voice>/_cmp/`. Refresh
+their data for the new word and synthesize them (needs `pypinyin`, then
+`edge-tts` + `ffmpeg`):
+
+```bash
+python tools/build_compare.py          # rebuild compare.json + src/compareData.ts
+python tone_drill.py --mode compare    # synthesize the _cmp/ clips (or --mode generate for everything)
+```
+
+Some tone pairs have no character to voice them (impossible syllables, rare
+neutral tones); those are recorded as `gaps` and the button is hidden for them.
+Commit `compare.json`, `src/compareData.ts`, and the new `_cmp/` mp3s.
+
 > ⚠ The lists in `src/data.ts` and `tone_drill.py` are **not** shared — add the
 > word to both: the first so the drill shows it, the second so the generator
 > makes its audio.
 
-**To add words to the live website:** make both edits, generate _all_ the audio, and
-open a PR that **includes the new `questions/+0/…` mp3 files**. CI builds the
-JavaScript but does **not** synthesize audio — if the clips aren't committed, the
-new words will be silent on the deployed site.
+**To add words to the live website:** make both edits, refresh the compare data,
+generate _all_ the audio (`--mode generate` covers the normal and `_cmp/` clips),
+and open a PR that **includes the new `questions/+0/…` mp3 files** (`_cmp/`
+included) plus `compare.json` and `src/compareData.ts`. CI builds the JavaScript
+but does **not** synthesize audio — if the clips aren't committed, the new words
+will be silent on the deployed site.
 
 ### Layout
 

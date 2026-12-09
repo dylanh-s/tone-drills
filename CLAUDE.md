@@ -76,12 +76,34 @@ The web app reads `src/data.ts`; the Python audio generator reads
 add a word:
 1. Add it to `src/data.ts` (so the drill shows it).
 2. Add it to `tone_drill.py` (so the generator can synthesize it).
-3. Run `python tone_drill.py --mode generate` (needs `edge-tts` + `ffmpeg`) to
-   create the clips.
-4. Commit the new `questions/+0/…` mp3s — **CI does not generate audio**, so a
-   word without committed clips is silent on the live site.
+3. Run `python tools/build_compare.py` (needs `pypinyin`) to refresh the
+   compare-mode data (`compare.json` + `src/compareData.ts`) for the new word.
+4. Run `python tone_drill.py --mode generate` (needs `edge-tts` + `ffmpeg`) to
+   create the clips — this makes the normal clips **and** the compare clips.
+5. Commit the new `questions/+0/…` mp3s (including `_cmp/`) plus `compare.json`
+   and `src/compareData.ts` — **CI does not generate audio**, so a word without
+   committed clips is silent on the live site.
 
 See the README's "Adding or editing words" section for the fuller version.
+
+## Compare mode ("hear your tones")
+
+After a wrong answer the verdict view offers a **▶ hear your tones** button (key
+`g`) that plays the drill word's own syllables spoken with the *guessed* tone
+pair, in the question's voice — an A/B against the real word (still `w`).
+
+- Clips are keyed by pinyin at `questions/+0/<voice>/_cmp/<s1><t1>-<s2><t2>.mp3`
+  (one primary voice, speed +0, bare only). They ship via the existing
+  `cp -r questions/+0` deploy step — no workflow change.
+- `tools/build_compare.py` (dev-only, needs `pypinyin`) derives each word's
+  toneless base pinyin and picks a representative hanzi per `(syllable, tone)`
+  (primary reading only, so TTS speaks the right tone) to use as a synthesis
+  vehicle. It writes `compare.json` (vehicle hanzi, read by the generator) and
+  `src/compareData.ts` (`COMPARE[word] = { py, gaps }`, read by the web app).
+- **Gaps:** some `(syllable, tone)` have no character (phonotactically
+  impossible syllables, rare neutral tones). Those pairs are listed in `gaps`
+  and the button is simply hidden for them.
+- Regenerate just these clips with `python tone_drill.py --mode compare`.
 
 ## Layout constraints to preserve (these were hard-won)
 
