@@ -30,6 +30,7 @@ Two modes:
 import argparse
 import asyncio
 import hashlib
+import json
 import random
 import shutil
 import subprocess
@@ -129,6 +130,15 @@ KEY_FILE = Path("drill_key.txt")
 QUESTIONS_DIR = Path("questions")
 LUCIA_OPTIONS = 4          # options shown per question
 LUCIA_DOUBLE_CHANCE = 0.25  # chance a question has two correct options
+
+# Compare mode ("hear your tones"): the word's own syllables spoken with the
+# guessed tone pair. Clips are keyed by pinyin and live alongside the normal
+# clips, in a single voice at speed +0 only:
+#   questions/+0/<voice>/_cmp/<s1><t1>-<s2><t2>.mp3
+# The vehicle hanzi come from compare.json (built by tools/build_compare.py).
+COMPARE_FILE = Path("compare.json")
+COMPARE_SUBDIR = "_cmp"
+COMPARE_VOICE = VOICES[0]   # single voice; the web app plays it as the primary
 
 # ----------------------------------------------------------------------
 # Shared helpers
@@ -432,9 +442,36 @@ def all_clips():
     return jobs
 
 
+def compare_clip(key: str, voice: str = COMPARE_VOICE) -> Path:
+    """Cache path for a compare-mode clip, keyed by pinyin (e.g. 'ma3-yi2')."""
+    return QUESTIONS_DIR / speed_tag(0) / voice / COMPARE_SUBDIR / f"{key}.mp3"
+
+
+def compare_clips():
+    """Jobs for every compare-mode clip, from compare.json (one voice, +0, bare).
+
+    Each distinct pinyin key maps to a vehicle hanzi pair that reads with those
+    exact syllables and tones; synthesizing it gives the drill word as it would
+    sound mispronounced with the guessed tones.
+    """
+    if not COMPARE_FILE.exists():
+        print(f"{COMPARE_FILE} not found — run `python tools/build_compare.py` first.")
+        return []
+    data = json.loads(COMPARE_FILE.read_text(encoding="utf-8"))
+    jobs = []
+    for key, hanzi in sorted(data.get("clips", {}).items()):
+        jobs.append((hanzi, COMPARE_VOICE, 0, compare_clip(key)))
+    return jobs
+
+
+def build_compare_clips(concurrency: int = 12):
+    """Pre-generate (or reuse) every compare-mode clip."""
+    _generate(compare_clips(), concurrency)
+
+
 def build_all_clips(concurrency: int = 12):
     """Pre-generate the entire corpus so every future run is fully cached."""
-    _generate(all_clips(), concurrency)
+    _generate(all_clips() + compare_clips(), concurrency)
 
 
 def run_interactive(count: int, seed):
@@ -454,9 +491,12 @@ def run_interactive(count: int, seed):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
     parser.add_argument(
-        "--mode", choices=("interactive", "file", "generate"), default="interactive",
-        help="interactive TUI drill (default), build the exam mp3 file, or "
-             "'generate' to pre-build every clip (all words/voices/speeds) and exit",
+        "--mode", choices=("interactive", "file", "generate", "compare"),
+        default="interactive",
+        help="interactive TUI drill (default), build the exam mp3 file, "
+             "'generate' to pre-build every clip (all words/voices/speeds, plus "
+             "compare clips) and exit, or 'compare' to build just the "
+             "compare-mode clips and exit",
     )
     parser.add_argument("--count", type=int, default=COUNT, help="number of items")
     parser.add_argument(
@@ -467,6 +507,10 @@ def main():
 
     if args.mode == "generate":
         build_all_clips()
+        return
+
+    if args.mode == "compare":
+        build_compare_clips()
         return
 
     if args.seed is None:
