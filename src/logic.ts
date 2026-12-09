@@ -10,6 +10,7 @@ import {
   VOICES,
 } from "./data.js";
 import { Rng } from "./rng.js";
+import { COMPARE } from "./compareData.js";
 
 export type Verdict = "correct" | "sandhi" | "wrong";
 
@@ -57,6 +58,73 @@ export function pickVoice(word: string, numVoices: number, seed: number): string
 export function questionClip(word: string, voice: string, frame = false): string {
   const name = frame ? `${word}_frame.mp3` : `${word}.mp3`;
   return `questions/${SPEED_TAG}/${voice}/${encodeURIComponent(name)}`;
+}
+
+// -- compare mode ("hear your tones") -----------------------------------
+// Play the drill word's own syllables spoken with the guessed tone pair.
+// Clips are keyed by pinyin and synthesized up front (see tools/build_compare.py
+// and `tone_drill.py --mode compare`).
+
+const TONE_MARKS: Record<string, string[]> = {
+  a: ["a", "ā", "á", "ǎ", "à", "a"],
+  e: ["e", "ē", "é", "ě", "è", "e"],
+  i: ["i", "ī", "í", "ǐ", "ì", "i"],
+  o: ["o", "ō", "ó", "ǒ", "ò", "o"],
+  u: ["u", "ū", "ú", "ǔ", "ù", "u"],
+  v: ["ü", "ǖ", "ǘ", "ǚ", "ǜ", "ü"],
+};
+
+/** A toneless pinyin syllable + tone digit (1–5) -> tone-marked pinyin.
+ *  '5' (neutral) renders without a mark. Vowel choice follows the standard
+ *  rule: a, then e, then the o of 'ou', else the last vowel. */
+export function toneMark(syll: string, tone: string): string {
+  const t = Number(tone);
+  if (!(t >= 1 && t <= 5)) return syll;
+  let target = -1;
+  const idxA = syll.indexOf("a");
+  const idxE = syll.indexOf("e");
+  const idxOu = syll.indexOf("ou");
+  if (idxA >= 0) target = idxA;
+  else if (idxE >= 0) target = idxE;
+  else if (idxOu >= 0) target = idxOu;
+  else {
+    for (let i = syll.length - 1; i >= 0; i--) {
+      if ("aeiouv".includes(syll[i])) { target = i; break; }
+    }
+  }
+  if (target < 0) return syll;
+  const ch = syll[target];
+  const marks = TONE_MARKS[ch];
+  if (!marks) return syll;
+  return syll.slice(0, target) + marks[t] + syll.slice(target + 1);
+}
+
+/** Tone-marked pinyin for the word spoken with `pair` (e.g. ['ma','yi'], '3-2'
+ *  -> 'mǎ yí'). Returns null if the word has no compare data. */
+export function guessPinyin(word: string, pair: string): string | null {
+  const entry = COMPARE[word];
+  const t = toneDigits(pair);
+  if (!entry || t.length !== 2) return null;
+  return `${toneMark(entry.py[0], t[0])} ${toneMark(entry.py[1], t[1])}`;
+}
+
+/** True if we have a synthesizable sample of `word` spoken with `pair`. */
+export function hasCompareClip(word: string, pair: string): boolean {
+  const entry = COMPARE[word];
+  const t = toneDigits(pair);
+  if (!entry || t.length !== 2) return false;
+  const canonical = `${t[0]}-${t[1]}`;
+  return !entry.gaps.includes(canonical);
+}
+
+/** Relative URL of the compare clip for `word` spoken with `pair`, in `voice`.
+ *  Returns null when there is no such clip. */
+export function compareClip(word: string, pair: string, voice: string): string | null {
+  const entry = COMPARE[word];
+  const t = toneDigits(pair);
+  if (!entry || t.length !== 2 || !hasCompareClip(word, pair)) return null;
+  const key = `${entry.py[0]}${t[0]}-${entry.py[1]}${t[1]}`;
+  return `questions/${SPEED_TAG}/${voice}/_cmp/${encodeURIComponent(key)}.mp3`;
 }
 
 /** Deterministically select `count` (word, answer) pairs for a seed. */

@@ -5,6 +5,9 @@ import { play, stopPlayback } from "./audio.js";
 import {
   buildLuciaOptions,
   buildQuestions,
+  compareClip,
+  guessPinyin,
+  hasCompareClip,
   judge,
   pickVoice,
   Question,
@@ -294,6 +297,19 @@ export class DrillApp {
       lines.push(el("div", "warn small", "so 2-3 sounds right by ear but is not counted as correct."));
     }
 
+    // "Hear your tones": the drill word's own syllables spoken with the guessed
+    // tone pair, so you can A/B it against the real word (still on `w`). Shown
+    // only when the guess was off and we have a synthesizable sample.
+    if (result !== "correct" && q.userAnswer && hasCompareClip(q.word, q.userAnswer)) {
+      const py = guessPinyin(q.word, q.userAnswer);
+      const cmp = el("div", "cmp-row");
+      const btn = el("button", "btn cmp-btn", `▶ hear your tones${py ? " — " + py : ""}`);
+      btn.title = "the word spoken with the tones you guessed  (g)";
+      btn.onclick = () => this.playCompare();
+      cmp.append(btn);
+      lines.push(cmp);
+    }
+
     const nav = el("div", "nav-hint dim small", this.idx === this.questions.length - 1
       ? "Enter / → for results"
       : "Enter / → for the next question");
@@ -378,6 +394,7 @@ export class DrillApp {
       ["Playback", [
         ["w", "play the word"],
         ["⇧ w", "play it inside a sentence"],
+        ["g", "after answering: hear the word with your guessed tones"],
         ["a s d f", "play an option  (lucia)"],
         ["⇧ a/s/d/f", "play an option inside a sentence  (lucia)"],
       ]],
@@ -444,6 +461,12 @@ export class DrillApp {
         ["?", "help", () => this.toggleHelp()],
       ];
     }
+    if (!this.results && this.q && this.q.userAnswer !== null) {
+      const result = this.q.result ?? (this.q.correct ? "correct" : "wrong");
+      if (result !== "correct" && hasCompareClip(this.q.word, this.q.userAnswer)) {
+        items.push(["g", "your tones", () => this.playCompare()]);
+      }
+    }
     if (this.onMenu) items.push(menuItem);
     for (const [key, desc, fn] of items) {
       const b = el("button", "fbtn");
@@ -463,6 +486,24 @@ export class DrillApp {
 
   private autoplayPrompt(): void {
     this.requestPlay(this.q.word, false);
+  }
+
+  /** Play the drill word spoken with the tones the user guessed (compare mode),
+   *  in the question's current voice. No-op unless the guess was wrong and a
+   *  sample exists. */
+  private playCompare(): void {
+    const q = this.q;
+    if (!q || q.userAnswer === null) return;
+    const result = q.result ?? (q.correct ? "correct" : "wrong");
+    if (result === "correct") return;
+    const url = compareClip(q.word, q.userAnswer, this.currentVoice);
+    if (!url) {
+      this.flash = "no sample for that tone pair";
+      this.renderAll();
+      return;
+    }
+    play(url);
+    this.renderAll();
   }
 
   private changeVoices(delta: number): void {
@@ -591,6 +632,7 @@ export class DrillApp {
       this.requestPlay(this.q.word, frame);
       return;
     }
+    if (key === "g") { this.playCompare(); return; }
     if (key === "c") { this.toggleChars(); return; }
     if (key === "l") { this.toggleMode(); return; }
     if (key === "[") { this.changeVoices(-1); return; }
